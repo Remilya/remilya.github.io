@@ -3,7 +3,7 @@
 ## Overview
 Personal portfolio, localization archive, and open-source showcase for **Remilya (İlker Ağırkaya)** at `https://remilya.dev/`.
 
-The visual system pairs **Remilya's OC mascot identity (`R / REMILYA` android catgirl emblem)** and an **Electric Ultraviolet dark color spectrum** with **Persona-style `15°` diagonal polygon stage choreography** and **full-screen `100svh` Scroll-Deck pacing**.
+The visual system pairs **Remilya's OC mascot identity (`R / REMILYA` hand-drawn catgirl mascot emblem)** and an **Electric Ultraviolet dark color spectrum** with **Persona-style `15°` diagonal polygon stage choreography** and **full-screen `100svh` Scroll-Deck pacing**.
 
 ---
 
