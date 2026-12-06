@@ -1,6 +1,6 @@
-import { gesture } from "./deck.js?v=20261125";
-import { content } from "./content.js?v=20261125";
-import { fxMangaTurn } from "./sakuga-fx.js?v=20261125";
+import { gesture } from "./deck.js?v=20261206";
+import { content } from "./content.js?v=20261206";
+import { fxMangaTurn } from "./sakuga-fx.js?v=20261206";
 
 const deterministicRand = (seed) => {
   const x = Math.sin(seed * 9301 + 49297) * 233280;
@@ -252,7 +252,7 @@ export function initAtmosphere() {
     Boolean(
       target &&
         target.closest &&
-        target.closest(".hero, .journey-panel, .contact-panel")
+        target.closest(".hero, .press-panel, .journey-panel, .contact-panel")
     );
 
   const drawSpark = (cx, cy, r, a) => {

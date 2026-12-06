@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param()
 
 $ErrorActionPreference = "Stop"
@@ -111,6 +111,8 @@ try {
 
   $fallbackContent = @(
     "Scarlet Survivors",
+    "https://touhougarakuta.com/news/261206a/",
+    "東方我楽多叢誌",
     "https://remilya356.itch.io/scarlet-survivors",
     "https://remilya.dev/ScarletSurvivors/",
     "Gensokyo 1:1 Interactive Atlas",

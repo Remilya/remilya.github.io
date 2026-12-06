@@ -788,20 +788,28 @@ export function initSakugaFx() {
   document.addEventListener("click", (e) => {
     if (calm) return;
     const target = e.target && e.target.closest
-      ? e.target.closest(".btn, .tool-link--primary, .route-pill, .lab-cta")
+      ? e.target.closest(
+          ".btn, .tool-link--primary, .route-pill, .lab-cta, .hero-press, .sl-press-badge, .press-card__link"
+        )
       : null;
     if (!target) return;
 
     const pt =
       e.clientX || e.clientY ? { x: e.clientX, y: e.clientY } : undefined;
 
-    if (target.id === "sl1-primary") {
+    if (
+      target.id === "sl1-primary" ||
+      target.id === "press-cta-article" ||
+      target.id === "hero-press-banner" ||
+      target.id === "sl1-press"
+    ) {
       fxDanmaku(target, pt);
     } else if (target.classList.contains("btn")) {
       fxImpact(target, "ultraviolet", pt);
     } else {
       const pal =
         target.id === "sl1-lab-cta" ||
+        target.id === "press-card-link" ||
         target.getAttribute("href") === "https://remilya.dev/ScarletSurvivors/"
           ? "scarlet"
           : "ultraviolet";

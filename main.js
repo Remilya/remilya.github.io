@@ -1,14 +1,15 @@
 import {
   STORAGE_KEY,
   SUPPORTED_LOCALES,
+  urls,
   content,
   stackGroups,
   shortRoutes
-} from "./js/content.js?v=20261125";
-import { initDeck } from "./js/deck.js?v=20261125";
-import { initSlices } from "./js/slices.js?v=20261125";
-import { initMangaShowcase, initAtmosphere } from "./js/showcase.js?v=20261125";
-import { initSakugaFx, fxSpark } from "./js/sakuga-fx.js?v=20261125";
+} from "./js/content.js?v=20261206";
+import { initDeck } from "./js/deck.js?v=20261206";
+import { initSlices } from "./js/slices.js?v=20261206";
+import { initMangaShowcase, initAtmosphere } from "./js/showcase.js?v=20261206";
+import { initSakugaFx, fxSpark } from "./js/sakuga-fx.js?v=20261206";
 
 const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) =>
@@ -101,6 +102,19 @@ function applyLink(el, label, href, external, ariaLabel) {
 }
 
 function renderHeroExtras(dict) {
+  if (dict.hero.pressBanner) {
+    setText("#hero-press-badge", dict.hero.pressBanner.badge);
+    setText("#hero-press-text", dict.hero.pressBanner.text);
+    const metaEl = $("#hero-press-meta");
+    if (metaEl) {
+      metaEl.innerHTML = esc(dict.hero.pressBanner.meta).replace(
+        "東方我楽多叢誌",
+        '<span lang="ja">東方我楽多叢誌</span>'
+      );
+    }
+    setText("#hero-press-cta", dict.hero.pressBanner.cta);
+  }
+
   const quickEl = $("#hero-quicklinks");
   if (quickEl) {
     quickEl.innerHTML = dict.hero.quickLinks
@@ -117,6 +131,47 @@ function renderHeroExtras(dict) {
       .map(
         (b, idx) =>
           `<div class="mascot-chip mascot-chip--${idx + 1}"><strong>${esc(b.code)}</strong><span>${esc(b.label)}</span></div>`
+      )
+      .join("");
+  }
+}
+
+function renderPressSection(dict) {
+  const p = dict.press;
+  if (!p) return;
+
+  setText("#press-eyebrow", p.eyebrow);
+  const titleEl = $("#press-title");
+  if (titleEl) {
+    titleEl.innerHTML = `<span class="cap cap--scarlet">${esc(p.cap)}</span>${esc(p.restTitle)}`;
+  }
+  setText("#press-subhead", p.subhead);
+  setText("#press-outlet-jp", p.outletJp);
+  setText("#press-outlet", p.outlet);
+  setText("#press-date", p.date);
+  setText("#press-stamp", p.stamp);
+  setText("#press-first-badge", p.firstBadge);
+  setText("#press-kind", p.kind);
+  setText("#press-game-sub", p.gameSub);
+  setText("#press-jp-headline", p.jpHeadline);
+  setText("#press-summary", p.summary);
+  setText("#press-source", p.source);
+
+  applyLink($("#press-card-link"), p.cardLink, urls.touhouGarakutaNews, true);
+  setText("#press-cta-article-text", p.ctaArticle);
+  const articleCta = $("#press-cta-article");
+  if (articleCta) {
+    articleCta.href = urls.touhouGarakutaNews;
+  }
+  applyLink($("#press-cta-play"), p.ctaPlay, urls.scarletSurvivorsItch, true);
+  applyLink($("#press-cta-ost"), p.ctaOst, urls.scarletSurvivorsOst, true);
+
+  const statsEl = $("#press-stats");
+  if (statsEl && Array.isArray(p.stats)) {
+    statsEl.innerHTML = p.stats
+      .map(
+        (s) =>
+          `<div class="press-stat${s.highlight ? " press-stat--hero" : ""}"><strong>${esc(s.value)}</strong><span>${esc(s.label)}</span></div>`
       )
       .join("");
   }
@@ -167,6 +222,10 @@ function renderSlicesCopy(dict) {
       item.secondaryHref,
       item.secondaryExternal
     );
+
+    if (item.pressLabel && item.pressHref) {
+      applyLink($(`#sl${k}-press`), item.pressLabel, item.pressHref, true);
+    }
 
     if (item.pills) {
       const pillsEl = $(`#sl${k}-pills`);
@@ -361,6 +420,7 @@ function applyLocale(locale, { announce = false, syncQuoteLang = false } = {}) {
 
   setText("#brand-subtitle", dict.brandSubtitle);
   setText("#nav-top", dict.nav.top);
+  setText("#nav-press", dict.nav.press);
   setText("#nav-library", dict.nav.library);
   setText("#nav-work", dict.nav.work);
   setText("#nav-translations", dict.nav.translations);
@@ -381,6 +441,7 @@ function applyLocale(locale, { announce = false, syncQuoteLang = false } = {}) {
   setText("#hero-scroll-hint", dict.hero.scrollHint);
   renderHeroExtras(dict);
 
+  renderPressSection(dict);
   renderSlicesCopy(dict);
   renderWorkSection(dict);
   renderMangaHeader(dict);

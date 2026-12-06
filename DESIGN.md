@@ -31,20 +31,22 @@ The visual system pairs **Remilya's OC mascot identity (`R / REMILYA` hand-drawn
 | `--uv-electric` | `#7e22ce` | **Slice 6 (`Scarlet Savior`)** Vivid Electric Ultraviolet fill |
 | `--violet` / `--amethyst` | `#7c3aed` / `#9333ea` | Primary CTAs, active tabs, and hard offset shadows |
 | `--uv-border` / `--lavender` | `#8b5cf6` / `#c4b5fd` | Card borders, kickers, mono route pills, and `.cap` accents |
+| `--scarlet` / `--scarlet-rose` / `--scarlet-gold` | `#be123c` / `#fb7185` / `#fde68a` | Scarlet Press Spotlight (`#press`), Hero Breaking-Press ribbon, and First Turkish Dev milestone badges |
 
 ---
 
 ## Stage Architecture (`100svh` Scroll Deck)
-1. **`#top` - Hero**: Asymmetric two-column poster + Remilya OC Mascot (`assets/remilya-mascot.webp`) over a rotated ultraviolet Persona frame with project chips underneath (led by **Scarlet Survivors**).
-2. **`#library` - Featured Projects (`7-Stop Sticky 15° Polygon Stage`)**:
-   - **Stop 1 (`#3b0764`)**: Scarlet Survivors (`Godot 4` Touhou 6 danmaku survivors for Windows x64 & Android APK) + lossless pixel-art 16:9 trailer facade (`youtube-nocookie.com`)
+1. **`#top` - Hero**: Asymmetric two-column poster + Breaking-Press Scarlet ribbon + Remilya OC Mascot (`assets/remilya-mascot.webp`) over a rotated ultraviolet Persona frame with project chips underneath (led by **Scarlet Survivors**).
+2. **`#press` - Press Spotlight (`Touhou Garakuta / 東方我楽多叢誌 Extra Edition`)**: Full-screen `100svh` Japanese-zine front page celebrating **Scarlet Survivors** as the first Turkish developer feature on Touhou Garakuta (`2026-12-06`), with authentic Japanese headline, highlight metrics, direct article CTA (`fxDanmaku`), and 15-track OST link.
+3. **`#library` - Featured Projects (`7-Stop Sticky 15° Polygon Stage`)**:
+   - **Stop 1 (`#3b0764`)**: Scarlet Survivors (`Godot 4` Touhou 6 danmaku survivors for Windows, Linux, Android & Web) + Touhou Garakuta press badge + lossless pixel-art 16:9 trailer facade (`youtube-nocookie.com`)
    - **Stop 2 (`#5b21b6`)**: Gensokyo 1:1 Interactive Atlas (`remilya.dev/Gensokyo/`)
    - **Stop 3 (`#2e1065`)**: Higurashi When They Cry TR (`remilya.dev/Higurashi/`) + embedded YouTube showcase video & live `TR / EN / 日本語` dialogue switcher
    - **Stop 4 (`#6b21a8`)**: Umineko When They Cry TR (`remilya.dev/Umineko/`) + Special Tea Party trailer preview & live `TR / EN / 日本語` Beatrice Red Truth switcher
    - **Stop 5 (`#4c1d95`)**: RAIDOU Remastered TR (`100%` PC Turkish patch)
    - **Stop 6 (`#7e22ce`)**: Scarlet Savior (`itch.io` Ren'Py psychological horror visual novel)
    - **Stop 7 (`is-comp`)**: Alternating `+15° / -15°` (`/ \ / \ /`) 6-shard Electric Ultraviolet panorama. Prior slices fold into clickable `.is-sliver` tabs on steps `2-6`.
-3. **`#work` - Open-Source Tools**: Crisp `2×2` graphic cards for `VOICEVOX Expressive TTS`, `Scroll-Hero`, `Watermark-Deksmo`, and `Deksmo WebGrab`.
-4. **`#translations` - Manga Translations**: Interactive 3-volume cover fan + active dossier for *Umineko Episode 1*, *Umineko Episode 2*, and *Re:Zero Arc 1*.
-5. **`#experience` - Background & Tools**: Connected 4-node graphic timeline + core technology strip.
-6. **`#contact` - Contact & Short Routes**: Social cards + permanent `remilya.dev` short-route index.
+4. **`#work` - Open-Source Tools**: Crisp `2×2` graphic cards for `VOICEVOX Expressive TTS`, `Scroll-Hero`, `Watermark-Deksmo`, and `Deksmo WebGrab`.
+5. **`#translations` - Manga Translations**: Interactive 3-volume cover fan + active dossier for *Umineko Episode 1*, *Umineko Episode 2*, and *Re:Zero Arc 1*.
+6. **`#experience` - Background & Tools**: Connected 4-node graphic timeline + core technology strip.
+7. **`#contact` - Contact & Short Routes**: Social cards + permanent `remilya.dev` short-route index.
