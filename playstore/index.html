@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Scarlet Survivors — Google Play Test (Android) | Remilya</title>
-    <meta name="description" content="Join the 1-minute Android closed test for Scarlet Survivors on Google Play. 100% free, ad-free, offline Touhou 6 pixel-art survivors game." />
-    <link rel="canonical" href="https://remilya.dev/playstore/" />
-    <meta property="og:title" content="Scarlet Survivors — Google Play Android Test (1 Min)" />
-    <meta property="og:description" content="3 quick steps to join the free, ad-free Android closed test for Scarlet Survivors on Google Play!" />
+    <title>Scarlet Survivors: Bullet Hell | Google Play (Android)</title>
+    <meta name="description" content="Download Scarlet Survivors: Bullet Hell free on Google Play. 100% free, offline, zero ads Touhou 6 pixel-art bullet-hell survivors fangame." />
+    <link rel="canonical" href="https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors" />
+    <meta property="og:title" content="Scarlet Survivors: Bullet Hell — Now Live on Google Play!" />
+    <meta property="og:description" content="12 playable Touhou 6 heroes, 7 stages + Extra, 31 Spell Cards, 5 languages. 100% free, offline & ad-free on Google Play." />
     <meta property="og:url" content="https://remilya.dev/playstore/" />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://remilya.dev/assets/scarlet-survivors-cover.webp" />
@@ -16,646 +16,129 @@
     <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png" />
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-    <style>
-      :root {
-        --ink: #080312;
-        --ink-raise: #110622;
-        --ink-panel: #1b0a36;
-        --paper: #ede9fe;
-        --paper-pure: #f5f3ff;
-        --muted: #c4b5fd;
-        --violet: #7c3aed;
-        --uv-border: #8b5cf6;
-        --crimson: #e11d48;
-        --gold: #fbbf24;
-        --emerald: #34d399;
-      }
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors" />
+    </noscript>
+    <script>
+      (function () {
+        var PLAY_URL = "https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors";
+        var INTENT_URL =
+          "intent://details?id=com.remilya.scarletsurvivors" +
+          "#Intent;scheme=market;package=com.android.vending;" +
+          "S.browser_fallback_url=" + encodeURIComponent(PLAY_URL) + ";end";
+        var ua = navigator.userAgent || "";
+        var isAndroid = /Android/i.test(ua);
+        var isInApp = /Instagram|FBAN|FBAV|TikTok|BytedanceWebview|Line\/|Twitter/i.test(ua);
 
+        if (isAndroid && isInApp) {
+          // Break out of Instagram / TikTok / X in-app WebView straight into the real Google Play app
+          window.location.href = INTENT_URL;
+        } else if (isAndroid) {
+          window.location.replace(INTENT_URL);
+        } else {
+          window.location.replace(PLAY_URL);
+        }
+      })();
+    </script>
+    <style>
       * { box-sizing: border-box; }
-      html { scroll-behavior: smooth; }
       body {
         margin: 0;
         min-height: 100svh;
-        background:
-          radial-gradient(circle at 20% 0%, rgba(225, 29, 72, 0.16), transparent 42%),
-          radial-gradient(circle at 85% 10%, rgba(124, 58, 237, 0.2), transparent 46%),
-          var(--ink);
-        color: var(--paper);
-        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-        line-height: 1.55;
-        padding: 1rem 0.9rem 3rem;
-      }
-
-      .shell {
-        max-width: 680px;
-        margin: 0 auto;
-        display: grid;
-        gap: 1rem;
-      }
-
-      .topbar {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 0.75rem;
-        flex-wrap: wrap;
-      }
-
-      .back-link {
-        color: var(--muted);
-        text-decoration: none;
-        font-size: 0.9rem;
-        font-weight: 700;
-        padding: 0.4rem 0.75rem;
-        border-radius: 999px;
-        border: 2px solid rgba(139, 92, 246, 0.45);
-        background: var(--ink-raise);
-      }
-      .back-link:hover { color: var(--paper-pure); border-color: var(--muted); }
-
-      .lang-switch {
-        display: inline-flex;
-        padding: 3px;
-        border-radius: 999px;
-        background: var(--ink-raise);
-        border: 2px solid var(--uv-border);
-      }
-      .lang-btn {
-        border: 0;
-        background: transparent;
-        color: var(--muted);
-        font-weight: 800;
-        font-size: 0.85rem;
-        padding: 0.35rem 0.85rem;
-        border-radius: 999px;
-        cursor: pointer;
-        transition: background 0.15s ease, color 0.15s ease;
-      }
-      .lang-btn[aria-pressed="true"] {
-        background: var(--crimson);
-        color: #ffffff;
-      }
-
-      .hero {
-        background: var(--ink-raise);
-        border: 3px solid var(--muted);
-        border-radius: 18px;
-        box-shadow: 6px 6px 0 var(--violet);
-        padding: 1.25rem;
-        display: grid;
-        gap: 0.95rem;
-      }
-
-      .hero-head {
-        display: flex;
-        align-items: center;
-        gap: 0.9rem;
-      }
-      .game-icon {
-        width: 64px;
-        height: 64px;
-        border-radius: 14px;
-        border: 2px solid var(--gold);
-        image-rendering: pixelated;
-        flex: none;
-        background: #140614;
-      }
-      .hero h1 {
-        margin: 0;
-        font-size: clamp(1.3rem, 4.5vw, 1.75rem);
-        line-height: 1.2;
-        color: var(--paper-pure);
-      }
-      .subtitle {
-        margin: 0.2rem 0 0;
-        font-size: 0.92rem;
-        color: var(--muted);
-      }
-
-      .badges {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.45rem;
-      }
-      .badge {
-        font-size: 0.78rem;
-        font-weight: 800;
-        letter-spacing: 0.02em;
-        padding: 0.25rem 0.65rem;
-        border-radius: 999px;
-        background: var(--ink-panel);
-        border: 1px solid var(--uv-border);
-        color: var(--paper-pure);
-      }
-      .badge.green {
-        border-color: rgba(52, 211, 153, 0.55);
-        color: var(--emerald);
-      }
-      .badge.gold {
-        border-color: rgba(251, 191, 36, 0.55);
-        color: var(--gold);
-      }
-
-      .hero-copy {
-        margin: 0;
-        font-size: 0.96rem;
-        color: var(--paper);
-      }
-
-      .media-preview {
-        border-radius: 12px;
-        overflow: hidden;
-        border: 2px solid rgba(196, 181, 253, 0.35);
-        background: #0d0418;
-      }
-      .media-preview img,
-      .media-preview video {
-        display: block;
-        width: 100%;
-        height: auto;
-        max-height: 360px;
-        object-fit: cover;
-      }
-      .media-caption {
-        padding: 0.5rem 0.75rem;
-        font-size: 0.82rem;
-        color: var(--muted);
-        border-top: 1px solid rgba(139, 92, 246, 0.3);
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        gap: 0.5rem;
-        flex-wrap: wrap;
-      }
-
-      .progress-wrap {
-        background: var(--ink-raise);
-        border: 2px solid var(--uv-border);
-        border-radius: 14px;
-        padding: 0.85rem 1rem;
-        display: grid;
-        gap: 0.5rem;
-      }
-      .progress-top {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        font-size: 0.88rem;
-        font-weight: 800;
-      }
-      .progress-track {
-        height: 10px;
-        border-radius: 999px;
-        background: #22103d;
-        overflow: hidden;
-      }
-      .progress-fill {
-        height: 100%;
-        width: 0%;
-        background: linear-gradient(90deg, var(--crimson), var(--gold), var(--emerald));
-        transition: width 0.25s ease;
-      }
-
-      .steps {
-        display: grid;
-        gap: 0.85rem;
-      }
-
-      .step-card {
-        background: var(--ink-raise);
-        border: 2px solid var(--uv-border);
-        border-radius: 16px;
-        padding: 1rem 1.05rem;
-        display: grid;
-        gap: 0.7rem;
-        transition: border-color 0.2s ease, background 0.2s ease;
-      }
-      .step-card.done {
-        border-color: var(--emerald);
-        background: rgba(16, 46, 38, 0.38);
-      }
-
-      .step-header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 0.6rem;
-      }
-      .step-title-wrap {
-        display: flex;
-        align-items: center;
-        gap: 0.65rem;
-      }
-      .step-num {
-        width: 30px;
-        height: 30px;
-        border-radius: 999px;
         display: grid;
         place-items: center;
-        font-weight: 900;
-        font-size: 0.95rem;
-        background: var(--crimson);
-        color: #fff;
-        flex: none;
-      }
-      .step-card.done .step-num {
-        background: var(--emerald);
-        color: #062119;
-      }
-      .step-title {
-        margin: 0;
-        font-size: 1.05rem;
-        color: var(--paper-pure);
-      }
-
-      .check-toggle {
-        border: 1px solid rgba(196, 181, 253, 0.4);
-        background: var(--ink-panel);
-        color: var(--muted);
-        border-radius: 999px;
-        padding: 0.25rem 0.65rem;
-        font-size: 0.78rem;
-        font-weight: 700;
-        cursor: pointer;
-        flex: none;
-      }
-      .step-card.done .check-toggle {
-        border-color: var(--emerald);
-        color: var(--emerald);
-      }
-
-      .step-desc {
-        margin: 0;
-        font-size: 0.92rem;
-        color: var(--paper);
-      }
-
-      .cta-btn {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 0.5rem;
-        width: 100%;
-        padding: 0.85rem 1rem;
-        border-radius: 12px;
-        border: 2px solid #fff;
-        background: var(--crimson);
-        color: #ffffff;
-        text-decoration: none;
-        font-weight: 900;
-        font-size: 1rem;
-        letter-spacing: 0.01em;
-        box-shadow: 4px 4px 0 #4c0519;
-        transition: transform 0.12s ease, filter 0.12s ease;
-      }
-      .cta-btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
-      .cta-btn:active { transform: translateY(1px); }
-      .cta-btn.step2 { background: var(--violet); box-shadow: 4px 4px 0 #2e1065; }
-      .cta-btn.step3 { background: #059669; box-shadow: 4px 4px 0 #064e3b; }
-
-      .notice {
-        background: rgba(251, 191, 36, 0.08);
-        border: 2px solid var(--gold);
-        border-radius: 16px;
-        padding: 1rem 1.1rem;
-      }
-      .notice h2 {
-        margin: 0 0 0.5rem;
-        font-size: 1rem;
-        color: var(--gold);
-      }
-      .notice ul {
-        margin: 0;
-        padding-left: 1.2rem;
-        display: grid;
-        gap: 0.4rem;
-        font-size: 0.92rem;
-      }
-
-      details.faq {
-        background: var(--ink-raise);
-        border: 2px solid rgba(139, 92, 246, 0.5);
-        border-radius: 14px;
-        padding: 0.85rem 1rem;
-      }
-      details.faq summary {
-        cursor: pointer;
-        font-weight: 800;
-        color: var(--muted);
-        font-size: 0.94rem;
-      }
-      details.faq p {
-        margin: 0.65rem 0 0;
-        font-size: 0.9rem;
-        color: var(--paper);
-      }
-
-      .footer {
+        padding: 24px;
+        background:
+          radial-gradient(circle at 50% 18%, rgba(224, 48, 76, 0.24), transparent 55%),
+          #120514;
+        color: #f5ecdc;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
         text-align: center;
-        font-size: 0.84rem;
-        color: var(--muted);
-        padding-top: 0.4rem;
-        display: grid;
-        gap: 0.45rem;
       }
-      .footer-links {
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 0.75rem;
+      .card {
+        width: 100%;
+        max-width: 420px;
+        background: #1d091e;
+        border: 2px solid #e4b856;
+        box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+        padding: 28px 22px;
       }
-      .footer a {
-        color: var(--paper-pure);
+      .tag {
+        color: #7ee29a;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1.6px;
+        text-transform: uppercase;
+        margin-bottom: 8px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 22px;
+        color: #ffeaa8;
+      }
+      p {
+        margin: 0 0 20px;
+        font-size: 14px;
+        color: #d8c7cc;
+        line-height: 1.5;
+      }
+      .btn-play {
+        display: block;
+        width: 100%;
+        padding: 14px 18px;
+        background: #167a48;
+        border: 2px solid #7ee29a;
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 700;
+        text-decoration: none;
+        letter-spacing: 0.4px;
+        margin-bottom: 12px;
+      }
+      .btn-sub {
+        display: inline-block;
+        color: #ffeaa8;
+        font-size: 13px;
         text-decoration: underline;
-        text-underline-offset: 3px;
+        margin-top: 4px;
       }
-
-      .hidden { display: none !important; }
     </style>
   </head>
   <body>
-    <main class="shell">
-      <nav class="topbar" aria-label="Navigation">
-        <a class="back-link" href="https://remilya.dev/">← remilya.dev</a>
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" class="lang-btn" id="btn-tr" aria-pressed="true">TR</button>
-          <button type="button" class="lang-btn" id="btn-en" aria-pressed="false">EN</button>
-        </div>
-      </nav>
-
-      <!-- HERO -->
-      <section class="hero">
-        <div class="hero-head">
-          <img class="game-icon" src="/assets/scarlet-survivors-icon.webp" alt="Scarlet Survivors Icon" width="64" height="64" />
-          <div>
-            <h1>Scarlet Survivors</h1>
-            <p class="subtitle" data-tr="Google Play Android Kapalı Test Rehberi (1 Dakika)" data-en="Google Play Android Closed Test Guide (1 Minute)">
-              Google Play Android Kapalı Test Rehberi (1 Dakika)
-            </p>
-          </div>
-        </div>
-
-        <div class="badges">
-          <span class="badge green" data-tr="✓ %100 Ücretsiz" data-en="✓ 100% Free">✓ %100 Ücretsiz</span>
-          <span class="badge green" data-tr="✓ Reklamsız" data-en="✓ Zero Ads">✓ Reklamsız</span>
-          <span class="badge green" data-tr="✓ İnternetsiz Çalışır" data-en="✓ 100% Offline">✓ İnternetsiz Çalışır</span>
-          <span class="badge gold" data-tr="⏱ 1 Dakika Sürer" data-en="⏱ Takes 1 Min">⏱ 1 Dakika Sürer</span>
-        </div>
-
-        <p class="hero-copy"
-           data-tr="Kendi geliştirdiğim piksel-art Touhou 6 mobil oyunum Scarlet Survivors'ı Google Play'de herkese açabilmek için Google kuralı gereği en az 12 Android kullanıcısının 14 gün test etmesi gerekiyor. Aşağıdaki 3 adımı sırayla yaparsanız çok büyük destek olmuş olursunuz!"
-           data-en="To launch my solo-developed Touhou 6 pixel-art mobile game Scarlet Survivors publicly on Google Play, Google requires at least 12 Android testers to keep it installed for 14 days. Completing these 3 quick steps in order helps a massive amount!">
-          Kendi geliştirdiğim piksel-art Touhou 6 mobil oyunum Scarlet Survivors'ı Google Play'de herkese açabilmek için Google kuralı gereği en az 12 Android kullanıcısının 14 gün test etmesi gerekiyor. Aşağıdaki 3 adımı sırayla yaparsanız çok büyük destek olmuş olursunuz!
-        </p>
-
-        <!-- HOW-TO / GAMEPLAY PREVIEW SLOT -->
-        <!-- How-to ekran kaydı eklemek istediğinde aşağıdaki <img> yerine <video src="./howto.mp4" controls playsinline poster="/assets/scarlet-survivors-cover.webp"></video> koyman yeterli! -->
-        <div class="media-preview">
-          <img src="/assets/scarlet-survivors-cover.webp" alt="Scarlet Survivors Gameplay Preview" loading="eager" />
-          <div class="media-caption">
-            <span data-tr="Android (Play Store) · 12 Kahraman · 7 Bölüm" data-en="Android (Play Store) · 12 Heroes · 7 Stages">Android (Play Store) · 12 Kahraman · 7 Bölüm</span>
-            <a href="https://x.com/Remilya356/status/2124983841769312612" target="_blank" rel="noopener noreferrer"
-               data-tr="30 sn Fragmanı İzle ↗" data-en="Watch 30s Trailer ↗">30 sn Fragmanı İzle ↗</a>
-          </div>
-        </div>
-      </section>
-
-      <!-- LIVE PROGRESS -->
-      <section class="progress-wrap" aria-live="polite">
-        <div class="progress-top">
-          <span id="progress-label" data-tr="İlerleme: 0 / 3 Adım" data-en="Progress: 0 / 3 Steps">İlerleme: 0 / 3 Adım</span>
-          <span id="progress-status" style="color: var(--gold);">0%</span>
-        </div>
-        <div class="progress-track">
-          <div class="progress-fill" id="progress-fill"></div>
-        </div>
-      </section>
-
-      <!-- 3 INTERACTIVE STEPS -->
-      <section class="steps" aria-label="3 Steps">
-        <!-- STEP 1 -->
-        <article class="step-card" id="card-1">
-          <div class="step-header">
-            <div class="step-title-wrap">
-              <span class="step-num" id="num-1">1</span>
-              <h2 class="step-title" data-tr="Google Test Grubuna Katıl" data-en="Join the Google Tester Group">Google Test Grubuna Katıl</h2>
-            </div>
-            <button type="button" class="check-toggle" data-step="1" data-tr="Tamamlandı işaretle" data-en="Mark done">Tamamlandı işaretle</button>
-          </div>
-          <p class="step-desc"
-             data-tr="Önce aşağıdaki linke tıklayıp açılan sayfada üstteki 'Gruba katıl' (Join group) butonuna basın. Sonra bu sayfaya geri dönün."
-             data-en="Tap the button below and click 'Join group' at the top of the page. Then come right back here for Step 2.">
-            Önce aşağıdaki linke tıklayıp açılan sayfada üstteki "Gruba katıl" (Join group) butonuna basın. Sonra bu sayfaya geri dönün.
-          </p>
-          <a class="cta-btn" data-step-link="1"
-             href="https://groups.google.com/g/scarlet-survivors-testers"
-             target="_blank" rel="noopener noreferrer"
-             data-tr="1️⃣ Google Grubuna Katıl ↗" data-en="1. Join Tester Group ↗">
-            1️⃣ Google Grubuna Katıl ↗
-          </a>
-        </article>
-
-        <!-- STEP 2 -->
-        <article class="step-card" id="card-2">
-          <div class="step-header">
-            <div class="step-title-wrap">
-              <span class="step-num" id="num-2">2</span>
-              <h2 class="step-title" data-tr="Test Kullanıcısı Ol" data-en="Opt In as a Tester">Test Kullanıcısı Ol</h2>
-            </div>
-            <button type="button" class="check-toggle" data-step="2" data-tr="Tamamlandı işaretle" data-en="Mark done">Tamamlandı işaretle</button>
-          </div>
-          <p class="step-desc"
-             data-tr="Play Store'da kullandığınız AYNI Google hesabıyla açıp 'Test kullanıcısı ol' (Become a tester) butonuna basın."
-             data-en="Open with the SAME Google account you use for Google Play, and tap 'Become a tester'.">
-            Play Store'da kullandığınız AYNI Google hesabıyla açıp "Test kullanıcısı ol" (Become a tester) butonuna basın.
-          </p>
-          <a class="cta-btn step2" data-step-link="2"
-             href="https://play.google.com/apps/testing/com.remilya.scarletsurvivors"
-             target="_blank" rel="noopener noreferrer"
-             data-tr="2️⃣ Test Kullanıcısı Ol ↗" data-en="2. Become a Tester ↗">
-            2️⃣ Test Kullanıcısı Ol ↗
-          </a>
-        </article>
-
-        <!-- STEP 3 -->
-        <article class="step-card" id="card-3">
-          <div class="step-header">
-            <div class="step-title-wrap">
-              <span class="step-num" id="num-3">3</span>
-              <h2 class="step-title" data-tr="Google Play'den İndir ve 1 Dk Aç" data-en="Download on Google Play & Open Once">Google Play'den İndir ve 1 Dk Aç</h2>
-            </div>
-            <button type="button" class="check-toggle" data-step="3" data-tr="Tamamlandı işaretle" data-en="Mark done">Tamamlandı işaretle</button>
-          </div>
-          <p class="step-desc"
-             data-tr="Artık Play Store sayfası açılacaktır! Oyunu indirin, bir kez açıp 1–2 dakika deneyin ve lütfen 14 gün boyunca telefonunuzdan silmeyin."
-             data-en="Now the Play Store listing is unlocked! Download the game, open it once for 1–2 minutes, and please keep it installed for 14 days.">
-            Artık Play Store sayfası açılacaktır! Oyunu indirin, bir kez açıp 1–2 dakika deneyin ve lütfen 14 gün boyunca telefonunuzdan silmeyin.
-          </p>
-          <a class="cta-btn step3" data-step-link="3"
-             href="https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors"
-             target="_blank" rel="noopener noreferrer"
-             data-tr="3️⃣ Google Play'den İndir ↗" data-en="3. Download on Google Play ↗">
-            3️⃣ Google Play'den İndir ↗
-          </a>
-        </article>
-      </section>
-
-      <!-- IMPORTANT REMINDERS -->
-      <section class="notice">
-        <h2 data-tr="⚠️ Önemli Hatırlatmalar" data-en="⚠️ Quick Important Notes">⚠️ Önemli Hatırlatmalar</h2>
-        <ul>
-          <li data-tr="1. ve 2. adımı Google Play Store'da oturum açtığınız AYNI Gmail hesabıyla yapın."
-              data-en="Use the SAME Google account for Steps 1 & 2 that you are signed into on the Google Play Store app.">
-            1. ve 2. adımı Google Play Store'da oturum açtığınız AYNI Gmail hesabıyla yapın.
-          </li>
-          <li data-tr="Oyunu indirdikten sonra en az 1 kez açıp 1–2 dakika oynayın ve 14 gün boyunca telefonunuzdan silmeyin (arada 1–2 kez açmanız yeterli)."
-              data-en="After installing, open the game once for 1–2 minutes and keep it installed for 14 days (opening it once or twice during the 2 weeks helps!).">
-            Oyunu indirdikten sonra en az 1 kez açıp 1–2 dakika oynayın ve 14 gün boyunca telefonunuzdan silmeyin (arada 1–2 kez açmanız yeterli).
-          </li>
-          <li data-tr="1. ve 2. adımı doğru hesapla yapmanıza rağmen 3. adımda hâlâ indirilemiyorsa merak etmeyin — Google sunucularında kısa bir senkronizasyon gecikmesi olabiliyor; lütfen birkaç saat sonra 3. linke tekrar tıklayın."
-              data-en="If you completed Steps 1 & 2 with the right account and Step 3 still doesn't open, don't worry — Google sometimes has a sync delay. Please try Step 3 again in a few hours!">
-            1. ve 2. adımı doğru hesapla yapmanıza rağmen 3. adımda hâlâ indirilemiyorsa merak etmeyin — Google sunucularında kısa bir senkronizasyon gecikmesi olabiliyor; lütfen birkaç saat sonra 3. linke tekrar tıklayın.
-          </li>
-          <li data-tr="Oyun %100 ücretsiz, reklamsız ve tamamen çevrimdışıdır; hiçbir kişisel veri toplamaz ve internet izni bile istemez."
-              data-en="100% free, zero ads, completely offline — collects zero personal data and doesn't even request internet permission.">
-            Oyun %100 ücretsiz, reklamsız ve tamamen çevrimdışıdır; hiçbir kişisel veri toplamaz ve internet izni bile istemez.
-          </li>
-        </ul>
-      </section>
-
-      <!-- TROUBLESHOOTING FAQ -->
-      <details class="faq">
-        <summary data-tr="❓ 'Öğe bulunamadı' veya 'Uygulama mevcut değil' hatası alırsam ne yapmalıyım?"
-                 data-en="❓ Getting 'Item not found' or 'App not available' on Step 2 or 3?">
-          ❓ "Öğe bulunamadı" veya "Uygulama mevcut değil" hatası alırsam ne yapmalıyım?
-        </summary>
-        <p data-tr="Bu hata genelde üç sebepten çıkar: (1) 1. adımdaki Google Grubuna henüz katılmamışsınızdır, (2) telefonunuzdaki tarayıcıda (Chrome/Instagram içi tarayıcı) Play Store'dakinden FARKLI bir Gmail hesabı açıktır (sağ üstten 'Chrome'da Aç' deyip doğru hesaba geçin), veya (3) her şeyi doğru yaptıysanız Google'ın grup senkronizasyon gecikmesi vardır — bu durumda lütfen birkaç saat sonra 2. ve 3. adımı tekrar deneyin, otomatik açılacaktır!"
-           data-en="This usually happens for one of three reasons: (1) You haven't clicked 'Join group' in Step 1 yet, (2) Instagram's in-app browser is signed into a DIFFERENT Google account than your Play Store app (tap top-right menu → 'Open in Chrome' and switch accounts), or (3) if you did everything right, Google's servers sometimes have a sync delay — please wait a few hours and try Steps 2 & 3 again!">
-          Bu hata genelde üç sebepten çıkar: (1) 1. adımdaki Google Grubuna henüz katılmamışsınızdır, (2) telefonunuzdaki tarayıcıda (Chrome/Instagram içi tarayıcı) Play Store'dakinden FARKLI bir Gmail hesabı açıktır (sağ üstten "Chrome'da Aç" deyip doğru hesaba geçin), veya (3) her şeyi doğru yaptıysanız Google'ın grup senkronizasyon gecikmesi vardır — bu durumda lütfen birkaç saat sonra 2. ve 3. adımı tekrar deneyin, otomatik açılacaktır!
-        </p>
-      </details>
-
-      <details class="faq">
-        <summary data-tr="🍎 iPhone / iPad veya PC kullanıyorsam nasıl deneyebilirim?"
-                 data-en="🍎 On iPhone / iPad or PC instead of Android?">
-          🍎 iPhone / iPad veya PC kullanıyorsam nasıl deneyebilirim?
-        </summary>
-        <p data-tr="Hiç indirme yapmadan doğrudan tarayıcıdan (iOS Safari ve PC uyumlu) ücretsiz demoyu oynayabilir, Windows tam sürümünü itch.io üzerinden indirebilirsiniz: "
-           data-en="You can play the instant zero-download Browser Demo (PC & iOS Safari) or grab the free Windows full version on itch.io: ">
-          Hiç indirme yapmadan doğrudan tarayıcıdan (iOS Safari ve PC uyumlu) ücretsiz demoyu oynayabilir, Windows tam sürümünü itch.io üzerinden indirebilirsiniz:
-        </p>
-        <p style="margin-top: 0.45rem;">
-          <a href="https://remilya356.itch.io/scarlet-survivors" target="_blank" rel="noopener noreferrer" style="color: var(--gold); font-weight: 800;">
-            remilya356.itch.io/scarlet-survivors ↗
-          </a>
-        </p>
-      </details>
-
-      <footer class="footer">
-        <div data-tr="Destek olan herkese şimdiden çok teşekkürler! 🎮🙏" data-en="Thank you so much to everyone helping test! 🎮🙏">
-          Destek olan herkese şimdiden çok teşekkürler! 🎮🙏
-        </div>
-        <div class="footer-links">
-          <a href="https://remilya356.itch.io/scarlet-survivors" target="_blank" rel="noopener noreferrer">itch.io</a>
-          <a href="https://remilya.dev/privacy/scarlet-survivors/">Privacy Policy</a>
-          <a href="https://x.com/Remilya356" target="_blank" rel="noopener noreferrer">X (@Remilya356)</a>
-          <a href="https://www.youtube.com/watch?v=3eh4nAdgP3g" target="_blank" rel="noopener noreferrer">Full OST (YouTube)</a>
-        </div>
-      </footer>
+    <main class="card">
+      <div class="tag">Google Play &middot; 100% Free &amp; Offline</div>
+      <h1>Scarlet Survivors: Bullet Hell</h1>
+      <p>
+        Google Play'e yönlendiriliyorsunuz...<br />
+        Redirecting to Google Play...
+      </p>
+      <a
+        id="open-play-btn"
+        class="btn-play"
+        href="https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors"
+      >
+        &#9654; Google Play'de Aç / Open in Google Play
+      </a>
+      <a
+        class="btn-sub"
+        href="https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors"
+      >
+        Web bağlantısı / Direct web link
+      </a>
     </main>
-
     <script>
       (function () {
-        var STORAGE_KEY = "scarlet_playtest_steps_v1";
-        var state = { 1: false, 2: false, 3: false };
-        try {
-          var saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
-          if (saved && typeof saved === "object") {
-            state[1] = !!saved[1];
-            state[2] = !!saved[2];
-            state[3] = !!saved[3];
+        var ua = navigator.userAgent || "";
+        if (/Android/i.test(ua)) {
+          var PLAY_URL = "https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors";
+          var btn = document.getElementById("open-play-btn");
+          if (btn) {
+            btn.href =
+              "intent://details?id=com.remilya.scarletsurvivors" +
+              "#Intent;scheme=market;package=com.android.vending;" +
+              "S.browser_fallback_url=" + encodeURIComponent(PLAY_URL) + ";end";
           }
-        } catch (e) {}
-
-        var params = new URLSearchParams(window.location.search);
-        var urlLang = (params.get("lang") || "").toLowerCase();
-        var navLang = (navigator.language || "en").toLowerCase();
-        var lang = urlLang === "en" || urlLang === "tr" ? urlLang : (navLang.startsWith("tr") ? "tr" : "en");
-
-        var btnTr = document.getElementById("btn-tr");
-        var btnEn = document.getElementById("btn-en");
-        var progressLabel = document.getElementById("progress-label");
-        var progressStatus = document.getElementById("progress-status");
-        var progressFill = document.getElementById("progress-fill");
-
-        function saveState() {
-          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
         }
-
-        function renderLang() {
-          document.documentElement.lang = lang;
-          btnTr.setAttribute("aria-pressed", String(lang === "tr"));
-          btnEn.setAttribute("aria-pressed", String(lang === "en"));
-          document.querySelectorAll("[data-tr][data-en]").forEach(function (el) {
-            el.textContent = el.getAttribute("data-" + lang);
-          });
-          renderProgress();
-        }
-
-        function renderProgress() {
-          var doneCount = (state[1] ? 1 : 0) + (state[2] ? 1 : 0) + (state[3] ? 1 : 0);
-          var pct = Math.round((doneCount / 3) * 100);
-          progressFill.style.width = pct + "%";
-          if (doneCount === 3) {
-            progressLabel.textContent = lang === "tr" ? "Harika! 3 / 3 Adım Tamamlandı 🎉" : "Awesome! 3 / 3 Steps Completed 🎉";
-            progressStatus.textContent = "100%";
-            progressStatus.style.color = "var(--emerald)";
-          } else {
-            progressLabel.textContent = lang === "tr"
-              ? "İlerleme: " + doneCount + " / 3 Adım"
-              : "Progress: " + doneCount + " / 3 Steps";
-            progressStatus.textContent = pct + "%";
-            progressStatus.style.color = "var(--gold)";
-          }
-
-          [1, 2, 3].forEach(function (n) {
-            var card = document.getElementById("card-" + n);
-            var num = document.getElementById("num-" + n);
-            var toggle = document.querySelector('.check-toggle[data-step="' + n + '"]');
-            if (state[n]) {
-              card.classList.add("done");
-              num.textContent = "✓";
-              toggle.textContent = lang === "tr" ? "✓ Tamam" : "✓ Done";
-            } else {
-              card.classList.remove("done");
-              num.textContent = String(n);
-              toggle.textContent = lang === "tr" ? "Tamamlandı işaretle" : "Mark done";
-            }
-          });
-        }
-
-        btnTr.addEventListener("click", function () { lang = "tr"; renderLang(); });
-        btnEn.addEventListener("click", function () { lang = "en"; renderLang(); });
-
-        document.querySelectorAll("[data-step-link]").forEach(function (a) {
-          a.addEventListener("click", function () {
-            var s = Number(a.getAttribute("data-step-link"));
-            state[s] = true;
-            saveState();
-            renderProgress();
-          });
-        });
-
-        document.querySelectorAll(".check-toggle").forEach(function (btn) {
-          btn.addEventListener("click", function () {
-            var s = Number(btn.getAttribute("data-step"));
-            state[s] = !state[s];
-            saveState();
-            renderProgress();
-          });
-        });
-
-        renderLang();
       })();
     </script>
   </body>
