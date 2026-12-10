@@ -7,7 +7,7 @@
     <meta
       id="meta-description"
       name="description"
-      content="Independent software &amp; game developer behind Touhou 6 danmaku fangame Scarlet Survivors (featured on Japanese Touhou media 東方我楽多叢誌 — Godot 4, Windows, Linux, Android &amp; Web), interactive Gensokyo 1:1 Atlas, VOICEVOX/Python desktop tools, and Turkish game patches."
+      content="Independent developer behind Scarlet Survivors (live on Google Play, 9× #1 on itch.io, featured on 東方我楽多叢誌), Gensokyo 1:1 Atlas, VOICEVOX/Python desktop tools, and Turkish game patches."
     />
     <meta name="theme-color" content="#080312" />
     <link rel="canonical" href="https://remilya.dev/" />
@@ -22,7 +22,7 @@
     <meta
       id="og-description"
       property="og:description"
-      content="Independent software &amp; game developer behind Touhou 6 danmaku fangame Scarlet Survivors (featured on Japanese Touhou media 東方我楽多叢誌 — Godot 4, Windows, Linux, Android &amp; Web), interactive Gensokyo 1:1 Atlas, VOICEVOX/Python desktop tools, and Turkish game patches."
+      content="Independent developer behind Scarlet Survivors (live on Google Play, 9× #1 on itch.io, featured on 東方我楽多叢誌), Gensokyo 1:1 Atlas, VOICEVOX/Python desktop tools, and Turkish game patches."
     />
     <meta property="og:url" content="https://remilya.dev/" />
     <meta property="og:image" content="https://remilya.dev/assets/remilya-social.jpg?v=20261127" />
@@ -36,7 +36,7 @@
     <meta
       id="twitter-description"
       name="twitter:description"
-      content="Independent software &amp; game developer behind Touhou 6 danmaku fangame Scarlet Survivors (featured on Japanese Touhou media 東方我楽多叢誌 — Godot 4, Windows, Linux, Android &amp; Web), interactive Gensokyo 1:1 Atlas, VOICEVOX/Python desktop tools, and Turkish game patches."
+      content="Independent developer behind Scarlet Survivors (live on Google Play, 9× #1 on itch.io, featured on 東方我楽多叢誌), Gensokyo 1:1 Atlas, VOICEVOX/Python desktop tools, and Turkish game patches."
     />
     <meta name="twitter:image" content="https://remilya.dev/assets/remilya-social.jpg?v=20261127" />
 
@@ -96,9 +96,20 @@
       })();
     </script>
 
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFTHX7FSWY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-MFTHX7FSWY", { transport_type: "beacon" });
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=20261206" />
+    <link rel="stylesheet" href="styles.css?v=20261210" />
     <link
       rel="preload"
       as="image"
@@ -107,12 +118,12 @@
       imagesizes="(max-width: 860px) 235px, 430px"
       fetchpriority="high"
     />
-    <link rel="modulepreload" href="main.js?v=20261206" />
-    <link rel="modulepreload" href="js/content.js?v=20261206" />
-    <link rel="modulepreload" href="js/deck.js?v=20261206" />
-    <link rel="modulepreload" href="js/slices.js?v=20261206" />
-    <link rel="modulepreload" href="js/showcase.js?v=20261206" />
-    <link rel="modulepreload" href="js/sakuga-fx.js?v=20261206" />
+    <link rel="modulepreload" href="main.js?v=20261210" />
+    <link rel="modulepreload" href="js/content.js?v=20261210" />
+    <link rel="modulepreload" href="js/deck.js?v=20261210" />
+    <link rel="modulepreload" href="js/slices.js?v=20261210" />
+    <link rel="modulepreload" href="js/showcase.js?v=20261210" />
+    <link rel="modulepreload" href="js/sakuga-fx.js?v=20261210" />
     <link
       rel="preload"
       as="style"
@@ -268,6 +279,12 @@
           <path d="M7 17 17 7M9.5 7H17v7.5" />
         </g>
       </symbol>
+      <symbol id="i-playstore" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          d="M4.5 3.4c-.3.3-.5.8-.5 1.4v14.4c0 .6.2 1.1.5 1.4l.1.1 8.1-8.1v-.2L4.6 3.3l-.1.1zm10.9 10.9-2.7-2.7v-.2l2.7-2.7.1.1 3.2 1.8c.9.5.9 1.4 0 1.9l-3.2 1.8-.1 0zm-9.8 6.4 8.7-5-2.6-2.6-6.1 7.6zm0-17.4 6.1 7.6 2.6-2.6-8.7-5z"
+        />
+      </symbol>
     </svg>
 
     <a class="skip" id="skip-link" href="#deck">Skip to main content</a>
@@ -334,10 +351,10 @@
         <div class="wrap hero-wrap">
           <div class="hero-copy">
             <a class="hero-press" id="hero-press-banner" href="#press">
-              <span class="hero-press__badge" id="hero-press-badge">★ FIRST TR</span>
+              <span class="hero-press__badge" id="hero-press-badge">★ 9× #1 · LIVE</span>
               <span class="hero-press__body">
-                <strong class="hero-press__title" id="hero-press-text">Featured on Touhou Garakuta!</strong>
-                <span class="hero-press__meta" id="hero-press-meta">Scarlet Survivors · <span lang="ja">東方我楽多叢誌</span> · Dec 6, 2026</span>
+                <strong class="hero-press__title" id="hero-press-text">Now on Google Play &amp; Featured in Japan!</strong>
+                <span class="hero-press__meta" id="hero-press-meta">Google Play · 9× #1 itch.io · <span lang="ja">東方我楽多叢誌</span></span>
               </span>
               <span class="hero-press__arrow" id="hero-press-cta" aria-hidden="true">↓</span>
             </a>
@@ -350,7 +367,7 @@
               Building indie games in Godot 4, local voice &amp; desktop tools, and full Turkish game &amp; manga localizations.
             </p>
             <p class="hero-sub" id="hero-sub">
-              Creator of Touhou 6 survivors fangame Scarlet Survivors (Windows, Linux, Android &amp; Web), Gensokyo 1:1 3D Atlas, Ren'Py VN Scarlet Savior, and open-source utilities.
+              Creator of Touhou 6 survivors fangame Scarlet Survivors (Google Play, PC, Steam Deck &amp; Web), Gensokyo 1:1 3D Atlas, Ren'Py VN Scarlet Savior, and open-source utilities.
             </p>
 
             <div class="ctas">
@@ -371,6 +388,10 @@
             </div>
 
             <div class="hero-qlinks" id="hero-quicklinks">
+              <a class="hero-qlink" href="https://remilya.dev/playstore/">
+                <span>Google Play</span>
+                <svg aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
               <a
                 class="hero-qlink"
                 href="https://remilya356.itch.io/scarlet-survivors"
@@ -415,7 +436,7 @@
               <div class="mascot-badges" id="hero-badges">
                 <div class="mascot-chip mascot-chip--1">
                   <strong>Scarlet Survivors</strong>
-                  <span>Godot 4 · Win / Linux / APK / Web</span>
+                  <span>Google Play · Win / Linux / Web</span>
                 </div>
                 <div class="mascot-chip mascot-chip--2">
                   <strong>Gensokyo 1:1</strong>
@@ -442,14 +463,14 @@
         <div class="wrap press-wrap">
           <div class="press-head">
             <div class="press-head__meta">
-              <p class="kicker kicker--scarlet" id="press-eyebrow">PRESS FEATURE · DEC 6, 2026</p>
+              <p class="kicker kicker--scarlet" id="press-eyebrow">PRESS &amp; RANKINGS · DEC 2026</p>
               <span class="press-first-pill" id="press-first-badge">★ FIRST TURKISH DEV</span>
             </div>
             <h2 class="h2 press-h2" id="press-title">
               <span class="cap cap--scarlet">F</span>eatured in Japan!
             </h2>
             <p class="press-subhead" id="press-subhead">
-              First Turkish developer featured on Japan's premier Touhou media portal, Touhou Garakuta.
+              First Turkish developer featured on Touhou Garakuta. Now live on Google Play and 9× #1 on itch.io.
             </p>
           </div>
 
@@ -470,7 +491,7 @@
               <div class="press-card__hero">
                 <img
                   class="press-card__icon is-pixel"
-                  src="assets/scarlet-survivors-icon.webp"
+                  src="assets/scarlet-survivors-icon.webp?v=20261210"
                   alt="Scarlet Survivors pixel-art emblem"
                   width="68"
                   height="68"
@@ -482,7 +503,7 @@
                     <strong class="press-game-name">Scarlet Survivors</strong>
                     <span class="press-kind" id="press-kind">PRESS RELEASE</span>
                   </div>
-                  <span class="press-game-sub" id="press-game-sub">Touhou 6 (EoSD) · Free Danmaku Survivors</span>
+                  <span class="press-game-sub" id="press-game-sub">Touhou 6 (EoSD) · Free Offline Danmaku Survivors</span>
                 </div>
               </div>
 
@@ -491,7 +512,7 @@
               </blockquote>
 
               <p class="press-summary" id="press-summary">
-                My Touhou 6 fangame Scarlet Survivors got featured on Japan's biggest Touhou media portal.
+                My Touhou 6 fangame Scarlet Survivors got featured on Japan's biggest Touhou media portal, hit 9× #1 on itch.io, and launched free on Google Play.
               </p>
 
               <div class="press-card__foot">
@@ -511,20 +532,20 @@
             <div class="press-aside">
               <div class="press-stats" id="press-stats">
                 <div class="press-stat press-stat--hero">
+                  <strong>#1 Survivor-like</strong>
+                  <span>9× #1 itch.io · #3 Bullet Hell</span>
+                </div>
+                <div class="press-stat">
+                  <strong>Google Play</strong>
+                  <span>177+ Countries · Free &amp; Offline</span>
+                </div>
+                <div class="press-stat">
                   <strong>FIRST TR</strong>
                   <span>Touhou Garakuta Feature</span>
                 </div>
                 <div class="press-stat">
                   <strong>12 Heroes</strong>
-                  <span>7 Stages · A/B Types</span>
-                </div>
-                <div class="press-stat">
-                  <strong>31 Spells</strong>
-                  <span>21 Evolutions · 4 Unions</span>
-                </div>
-                <div class="press-stat">
-                  <strong>15-Track OST</strong>
-                  <span>Win · Linux · APK · Web</span>
+                  <span>7 Stages · 5 Lang · 15 OST</span>
                 </div>
               </div>
 
@@ -541,22 +562,41 @@
                 </a>
                 <div class="press-subactions">
                   <a
+                    class="btn btn-play btn-sm"
+                    id="press-cta-playstore"
+                    href="https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg aria-hidden="true"><use href="#i-playstore" /></svg>
+                    <span id="press-cta-playstore-text">Google Play →</span>
+                  </a>
+                  <a
                     class="btn btn-violet btn-sm"
                     id="press-cta-play"
                     href="https://remilya356.itch.io/scarlet-survivors"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Play Free (itch.io) →
+                    itch.io (PC / Web) →
                   </a>
+                </div>
+                <div class="press-foot-links" id="press-foot-links">
                   <a
-                    class="btn btn-paper btn-sm"
-                    id="press-cta-ost"
+                    class="sl-sublink"
                     href="https://www.youtube.com/watch?v=3eh4nAdgP3g"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
                     15-Track OST →
+                  </a>
+                  <a
+                    class="sl-sublink"
+                    href="https://docs.google.com/document/d/1rCgEZLhTd3N0fVyJSrEdOOEmmwk61TAUOpVImN6cWwc/edit?usp=drivesdk"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Press Kit (EN) →
                   </a>
                 </div>
               </div>
@@ -578,10 +618,10 @@
             <!-- SLICE 1: SCARLET SURVIVORS (Deep Royal Amethyst #3b0764) -->
             <article class="sl sl-1" data-k="1" aria-labelledby="sl1-t">
               <div class="body">
-                <p class="sl-kicker" id="sl1-eyebrow">01 // GODOT 4 DANMAKU SURVIVORS (WIN · LINUX · ANDROID · WEB)</p>
+                <p class="sl-kicker" id="sl1-eyebrow">01 // GODOT 4 DANMAKU SURVIVORS (GOOGLE PLAY · PC · DECK · WEB)</p>
                 <h3 class="sl-t" id="sl1-t"><b class="cap">S</b>carlet Survivors</h3>
                 <p class="sl-s" id="sl1-desc">
-                  Free Touhou 6 danmaku survivors fangame made in Godot 4.
+                  Free, offline Touhou 6 danmaku survivors fangame. Now live on Google Play and 9× #1 on itch.io.
                 </p>
 
                 <div class="sl-showcase sl-showcase--video">
@@ -590,21 +630,20 @@
                       type="button"
                       class="yt-lite yt-lite--pixel"
                       id="scarlet-yt-btn"
-                      data-yt-id="Y_lwLCn5oVw"
-                      data-yt-title="Scarlet Survivors - Official 16:9 Trailer"
-                      aria-label="Scarlet Survivors - Play official 16:9 YouTube trailer"
+                      data-yt-id="6hnC6EJNm78"
+                      data-yt-title="Scarlet Survivors v2.1 - Official 16:9 Trailer"
+                      aria-label="Scarlet Survivors v2.1 - Play official 16:9 YouTube trailer"
                     >
                       <img
-                        class="is-pixel"
-                        src="assets/scarlet-survivors-video.webp"
-                        alt="Scarlet Survivors pixel-art cover and Stage 6 Lunatic danmaku gameplay preview"
-                        width="960"
-                        height="540"
+                        src="assets/scarlet-survivors-video.webp?v=20261210"
+                        alt="Scarlet Survivors v2.1 update Remilia artwork and Kourindou, Voile Orrery, Extra 7 stage preview"
+                        width="1280"
+                        height="720"
                         loading="lazy"
                         decoding="async"
                         fetchpriority="low"
                       />
-                      <span class="yt-lite__top" id="scarlet-yt-top" aria-hidden="true">Official 16:9 Trailer</span>
+                      <span class="yt-lite__top" id="scarlet-yt-top" aria-hidden="true">v2.1 Official 16:9 Trailer</span>
                       <span class="yt-lite__play" aria-hidden="true">
                         <svg viewBox="0 0 68 48" width="68" height="48">
                           <path
@@ -629,9 +668,21 @@
                       ★ FIRST TR · Touhou Garakuta Feature ↗
                     </a>
                     <ul class="sl-pills" id="sl1-pills">
-                      <li class="sl-pill">Win · Linux · Android · Web (EN / TR / JP)</li>
+                      <li class="sl-pill">Google Play · Win · Linux · Web</li>
+                      <li class="sl-pill">#1 Survivor-like · #3 Bullet Hell</li>
+                      <li class="sl-pill">5 Languages (EN / TR / JP / ES / 中文)</li>
                     </ul>
                     <div class="sl-actions">
+                      <a
+                        class="btn btn-play btn-sm"
+                        id="sl1-playstore"
+                        href="https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <svg aria-hidden="true"><use href="#i-playstore" /></svg>
+                        <span id="sl1-playstore-text">Google Play →</span>
+                      </a>
                       <a
                         class="btn btn-violet btn-sm"
                         id="sl1-primary"
@@ -639,16 +690,33 @@
                         target="_blank"
                         rel="noopener noreferrer"
                       >
-                        Play Free on itch.io →
+                        itch.io Free →
                       </a>
+                    </div>
+                    <div class="sl-sublinks" id="sl1-sublinks">
                       <a
                         class="sl-sublink"
-                        id="sl1-secondary"
-                        href="https://youtu.be/Y_lwLCn5oVw"
+                        href="https://remilya.booth.pm/items/9210281"
                         target="_blank"
                         rel="noopener noreferrer"
                       >
-                        Watch 16:9 Trailer →
+                        BOOTH (JP) →
+                      </a>
+                      <a
+                        class="sl-sublink"
+                        href="https://remilya356.itch.io/scarlet-survivors-scarlet-neko-pack"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Neko Pack + OST ($5) →
+                      </a>
+                      <a
+                        class="sl-sublink"
+                        href="https://youtu.be/6hnC6EJNm78"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        16:9 Trailer →
                       </a>
                     </div>
                   </div>
@@ -659,7 +727,7 @@
                 <span class="lab-idx">01</span>
                 <svg class="lab-ico" aria-hidden="true"><use href="#i-danmaku" /></svg>
                 <strong class="lab-title" id="sl1-lab-title">Scarlet Survivors</strong>
-                <span class="lab-sub" id="sl1-lab-sub">Win · Linux · APK · Web</span>
+                <span class="lab-sub" id="sl1-lab-sub">Google Play · PC · Web</span>
                 <a
                   class="lab-cta"
                   id="sl1-lab-cta"
@@ -1414,7 +1482,7 @@
                   <span class="tl-node__kind">OSS · Games · Modding</span>
                 </div>
                 <h3>Independent Software &amp; Game Localization</h3>
-                <p>Built Touhou 6 action game Scarlet Survivors (Godot 4, Windows &amp; Android), Gensokyo 1:1 Atlas, Ren'Py VN Scarlet Savior, Turkish patches for Umineko, Higurashi, and RAIDOU Remastered, plus open-source desktop tools.</p>
+                <p>Built Touhou 6 fangame Scarlet Survivors (live on Google Play, 9× #1 on itch.io, featured on Touhou Garakuta), Gensokyo 1:1 Atlas, Ren'Py VN Scarlet Savior, Turkish patches for Umineko, Higurashi, and RAIDOU Remastered, plus open-source desktop tools.</p>
               </div>
               <span class="tl-node__dot" aria-hidden="true"></span>
             </li>
@@ -1424,7 +1492,7 @@
             <p class="stack-bar__label" id="stack-label">LANGUAGES, ENGINES &amp; TOOLS</p>
             <div class="stack-cloud" id="stack-cloud">
               <span class="stack-pill">Godot 4 (GDScript / C#)</span>
-              <span class="stack-pill">Android SDK / APK</span>
+              <span class="stack-pill">Android / Google Play (AAB)</span>
               <span class="stack-pill">Python</span>
               <span class="stack-pill">Node.js</span>
               <span class="stack-pill">JavaScript (ES6+)</span>
@@ -1500,7 +1568,7 @@
               <span class="social-card__body">
                 <strong>itch.io</strong>
                 <span class="social-card__handle">@remilya356</span>
-                <span class="social-card__desc">Scarlet Survivors (Win/APK), Scarlet Savior VN &amp; 3D assets</span>
+                <span class="social-card__desc">Scarlet Survivors (PC/Web/APK), Neko Pack &amp; Scarlet Savior VN</span>
               </span>
               <svg class="social-card__arr" aria-hidden="true"><use href="#i-arrow" /></svg>
             </a>
@@ -1509,6 +1577,7 @@
           <div class="routes-box">
             <p class="routes-box__title" id="routes-title">SHORT LINKS (REMILYA.DEV)</p>
             <div class="routes-list" id="short-routes">
+              <a class="route-pill" href="https://remilya.dev/playstore/">/playstore</a>
               <a class="route-pill" href="https://remilya.dev/ScarletSurvivors/">/ScarletSurvivors</a>
               <a class="route-pill" href="https://remilya.dev/Gensokyo/">/Gensokyo</a>
               <a class="route-pill" href="https://remilya.dev/Higurashi/">/Higurashi</a>
@@ -1532,6 +1601,6 @@
       </section>
     </main>
 
-    <script type="module" src="main.js?v=20261206"></script>
+    <script type="module" src="main.js?v=20261210"></script>
   </body>
 </html>

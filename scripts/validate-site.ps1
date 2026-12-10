@@ -48,6 +48,8 @@ try {
     "README.md",
     "CNAME",
     "Raidou/index.html",
+    "playstore/index.html",
+    "googleplay/index.html",
     "ScarletSurvivors/index.html",
     "Scarlet-Survivors/index.html",
     "privacy/index.html",
@@ -64,6 +66,7 @@ try {
     "assets/remilya-social.jpg",
     "assets/scarlet-survivors-cover.webp",
     "assets/scarlet-survivors-video.webp",
+    "assets/scarlet-survivors-video-ja.webp",
     "assets/scarlet-survivors-icon.webp",
     "assets/gensokyo-cover.webp",
     "assets/scarlet-savior-cover.webp",
@@ -111,6 +114,8 @@ try {
 
   $fallbackContent = @(
     "Scarlet Survivors",
+    "https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors",
+    "https://remilya.dev/playstore/",
     "https://touhougarakuta.com/news/261206a/",
     "東方我楽多叢誌",
     "https://remilya356.itch.io/scarlet-survivors",

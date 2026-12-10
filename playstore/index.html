@@ -6,11 +6,13 @@
     <title>Scarlet Survivors: Bullet Hell | Google Play (Android)</title>
     <meta name="description" content="Download Scarlet Survivors: Bullet Hell free on Google Play. 100% free, offline, zero ads Touhou 6 pixel-art bullet-hell survivors fangame." />
     <link rel="canonical" href="https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors" />
-    <meta property="og:title" content="Scarlet Survivors: Bullet Hell — Now Live on Google Play!" />
-    <meta property="og:description" content="12 playable Touhou 6 heroes, 7 stages + Extra, 31 Spell Cards, 5 languages. 100% free, offline & ad-free on Google Play." />
+    <meta property="og:title" content="Scarlet Survivors: Bullet Hell | Now Live on Google Play!" />
+    <meta property="og:description" content="12 playable Touhou 6 heroes, 7 stages + Extra, 31 Spell Cards, 5 languages. 100% free, offline &amp; ad-free on Google Play." />
     <meta property="og:url" content="https://remilya.dev/playstore/" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://remilya.dev/assets/scarlet-survivors-cover.webp" />
+    <meta property="og:image" content="https://remilya.dev/assets/scarlet-survivors-cover.webp?v=20261210" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="500" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@Remilya356" />
     <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon-64.png" />
@@ -19,7 +21,16 @@
     <noscript>
       <meta http-equiv="refresh" content="0; url=https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors" />
     </noscript>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFTHX7FSWY"></script>
     <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-MFTHX7FSWY", { transport_type: "beacon" });
+
       (function () {
         var PLAY_URL = "https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors";
         var INTENT_URL =
@@ -29,15 +40,30 @@
         var ua = navigator.userAgent || "";
         var isAndroid = /Android/i.test(ua);
         var isInApp = /Instagram|FBAN|FBAV|TikTok|BytedanceWebview|Line\/|Twitter/i.test(ua);
+        var redirected = false;
 
-        if (isAndroid && isInApp) {
-          // Break out of Instagram / TikTok / X in-app WebView straight into the real Google Play app
-          window.location.href = INTENT_URL;
-        } else if (isAndroid) {
-          window.location.replace(INTENT_URL);
-        } else {
-          window.location.replace(PLAY_URL);
+        function goNow() {
+          if (redirected) return;
+          redirected = true;
+          if (isAndroid && isInApp) {
+            // Break out of Instagram / TikTok / X in-app WebView straight into the real Google Play app
+            window.location.href = INTENT_URL;
+          } else if (isAndroid) {
+            window.location.replace(INTENT_URL);
+          } else {
+            window.location.replace(PLAY_URL);
+          }
         }
+
+        gtag("event", "playstore_redirect", {
+          transport_type: "beacon",
+          source_route: window.location.pathname || "/playstore/",
+          is_android: isAndroid,
+          is_in_app: isInApp,
+          event_callback: goNow
+        });
+
+        window.setTimeout(goNow, 450);
       })();
     </script>
     <style>
@@ -62,6 +88,16 @@
         border: 2px solid #e4b856;
         box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
         padding: 28px 22px;
+      }
+      .app-icon {
+        display: block;
+        width: 64px;
+        height: 64px;
+        margin: 0 auto 14px;
+        border: 2px solid #e4b856;
+        background: #080312;
+        image-rendering: crisp-edges;
+        image-rendering: pixelated;
       }
       .tag {
         color: #7ee29a;
@@ -106,11 +142,19 @@
   </head>
   <body>
     <main class="card">
+      <img
+        class="app-icon"
+        src="/assets/scarlet-survivors-icon.webp?v=20261210"
+        alt="Scarlet Survivors icon"
+        width="64"
+        height="64"
+      />
       <div class="tag">Google Play &middot; 100% Free &amp; Offline</div>
       <h1>Scarlet Survivors: Bullet Hell</h1>
       <p>
         Google Play'e yönlendiriliyorsunuz...<br />
-        Redirecting to Google Play...
+        Redirecting to Google Play...<br />
+        <span lang="ja">Google Playへ移動しています...</span>
       </p>
       <a
         id="open-play-btn"

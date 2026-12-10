@@ -799,7 +799,9 @@ export function initSakugaFx() {
 
     if (
       target.id === "sl1-primary" ||
+      target.id === "sl1-playstore" ||
       target.id === "press-cta-article" ||
+      target.id === "press-cta-playstore" ||
       target.id === "hero-press-banner" ||
       target.id === "sl1-press"
     ) {

@@ -5,11 +5,11 @@ import {
   content,
   stackGroups,
   shortRoutes
-} from "./js/content.js?v=20261206";
-import { initDeck } from "./js/deck.js?v=20261206";
-import { initSlices } from "./js/slices.js?v=20261206";
-import { initMangaShowcase, initAtmosphere } from "./js/showcase.js?v=20261206";
-import { initSakugaFx, fxSpark } from "./js/sakuga-fx.js?v=20261206";
+} from "./js/content.js?v=20261210";
+import { initDeck } from "./js/deck.js?v=20261210";
+import { initSlices } from "./js/slices.js?v=20261210";
+import { initMangaShowcase, initAtmosphere } from "./js/showcase.js?v=20261210";
+import { initSakugaFx, fxSpark } from "./js/sakuga-fx.js?v=20261210";
 
 const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) =>
@@ -163,8 +163,22 @@ function renderPressSection(dict) {
   if (articleCta) {
     articleCta.href = urls.touhouGarakutaNews;
   }
+  setText("#press-cta-playstore-text", p.ctaPlayStore);
+  const playStoreCta = $("#press-cta-playstore");
+  if (playStoreCta) {
+    playStoreCta.href = urls.scarletSurvivorsPlayStore;
+  }
   applyLink($("#press-cta-play"), p.ctaPlay, urls.scarletSurvivorsItch, true);
-  applyLink($("#press-cta-ost"), p.ctaOst, urls.scarletSurvivorsOst, true);
+
+  const footLinksEl = $("#press-foot-links");
+  if (footLinksEl && Array.isArray(p.footLinks)) {
+    footLinksEl.innerHTML = p.footLinks
+      .map(
+        (l) =>
+          `<a class="sl-sublink" href="${esc(l.href)}"${renderLinkAttributes(l)}>${esc(l.label)}</a>`
+      )
+      .join("");
+  }
 
   const statsEl = $("#press-stats");
   if (statsEl && Array.isArray(p.stats)) {
@@ -177,15 +191,24 @@ function renderPressSection(dict) {
   }
 }
 
-function renderSlicesCopy(dict) {
+function renderSlicesCopy(dict, locale) {
   setText("#slices-sr-title", dict.slices.srTitle);
   setText("#slices-comp-banner", dict.slices.compBanner);
   setText("#higu-lang-label", dict.slices.higuLangLabel);
   setText("#umi-lang-label", dict.slices.umiLangLabel);
 
   const scarletYtBtn = $("#scarlet-yt-btn");
-  if (scarletYtBtn && dict.slices.scarletPlayAria) {
-    scarletYtBtn.setAttribute("aria-label", dict.slices.scarletPlayAria);
+  if (scarletYtBtn) {
+    if (dict.slices.scarletPlayAria) {
+      scarletYtBtn.setAttribute("aria-label", dict.slices.scarletPlayAria);
+    }
+    const thumb = scarletYtBtn.querySelector("img");
+    if (thumb) {
+      thumb.src =
+        locale === "ja"
+          ? "assets/scarlet-survivors-video-ja.webp?v=20261210"
+          : "assets/scarlet-survivors-video.webp?v=20261210";
+    }
   }
   setText("#scarlet-yt-top", dict.slices.scarletVideoTitle);
 
@@ -210,18 +233,39 @@ function renderSlicesCopy(dict) {
       setText(`#sl${k}-badge`, item.badge);
     }
 
+    if (item.playStoreLabel && item.playStoreHref) {
+      setText(`#sl${k}-playstore-text`, item.playStoreLabel);
+      const psEl = $(`#sl${k}-playstore`);
+      if (psEl) {
+        psEl.href = item.playStoreHref;
+      }
+    }
+
     applyLink(
       $(`#sl${k}-primary`),
       item.primaryLabel,
       item.primaryHref,
       item.primaryExternal
     );
-    applyLink(
-      $(`#sl${k}-secondary`),
-      item.secondaryLabel,
-      item.secondaryHref,
-      item.secondaryExternal
-    );
+
+    if (item.extraLinks) {
+      const subEl = $(`#sl${k}-sublinks`);
+      if (subEl) {
+        subEl.innerHTML = item.extraLinks
+          .map(
+            (l) =>
+              `<a class="sl-sublink" href="${esc(l.href)}"${renderLinkAttributes(l)}>${esc(l.label)}</a>`
+          )
+          .join("");
+      }
+    } else if (item.secondaryLabel && item.secondaryHref) {
+      applyLink(
+        $(`#sl${k}-secondary`),
+        item.secondaryLabel,
+        item.secondaryHref,
+        item.secondaryExternal
+      );
+    }
 
     if (item.pressLabel && item.pressHref) {
       applyLink($(`#sl${k}-press`), item.pressLabel, item.pressHref, true);
@@ -442,7 +486,7 @@ function applyLocale(locale, { announce = false, syncQuoteLang = false } = {}) {
   renderHeroExtras(dict);
 
   renderPressSection(dict);
-  renderSlicesCopy(dict);
+  renderSlicesCopy(dict, next);
   renderWorkSection(dict);
   renderMangaHeader(dict);
   renderExperienceSection(dict);

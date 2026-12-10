@@ -6,10 +6,25 @@ export const urls = {
   linkedin: "https://tr.linkedin.com/in/ilker-agirkaya",
   twitter: "https://x.com/Remilya356",
   itchProfile: "https://remilya356.itch.io/",
+  scarletSurvivorsPlayStore:
+    "https://play.google.com/store/apps/details?id=com.remilya.scarletsurvivors",
+  shortPlayStore: "https://remilya.dev/playstore/",
   scarletSurvivorsItch: "https://remilya356.itch.io/scarlet-survivors",
-  scarletSurvivorsTrailer: "https://youtu.be/Y_lwLCn5oVw",
+  scarletSurvivorsBooth: "https://remilya.booth.pm/items/9210281",
+  scarletSurvivorsNekoPack:
+    "https://remilya356.itch.io/scarlet-survivors-scarlet-neko-pack",
+  scarletSurvivorsTrailer: "https://youtu.be/6hnC6EJNm78",
   scarletSurvivorsOst: "https://www.youtube.com/watch?v=3eh4nAdgP3g",
   touhouGarakutaNews: "https://touhougarakuta.com/news/261206a/",
+  patreon: "https://www.patreon.com/c/Remilya",
+  pressKitEn:
+    "https://docs.google.com/document/d/1rCgEZLhTd3N0fVyJSrEdOOEmmwk61TAUOpVImN6cWwc/edit?usp=drivesdk",
+  pressKitJa:
+    "https://docs.google.com/document/d/1zWfB0l1icjz5FcMsgyQe7c7d0S1AJeE8Luf8PgszbWA/edit?usp=drivesdk",
+  pressKitTr:
+    "https://docs.google.com/document/d/1hLHN5JaqhDvknmB_tssGD8TtG8sTycpCK5wytil7I6s/edit?usp=drivesdk",
+  pressKitFolder:
+    "https://drive.google.com/drive/folders/1HRCDxSYaf8CXHISrf8S8XNoqWvs5Y5R",
   shortScarletSurvivors: "https://remilya.dev/ScarletSurvivors/",
   gensokyoAtlas: "https://remilya.dev/Gensokyo/",
   repoGensokyoAssets: "https://github.com/Remilya/gensokyo-assets",
@@ -72,7 +87,7 @@ export const uminekoQuotes = [
 
 export const stackGroups = [
   "Godot 4 (GDScript / C#)",
-  "Android SDK / APK",
+  "Android / Google Play (AAB)",
   "Python",
   "Node.js",
   "JavaScript (ES6+)",
@@ -88,6 +103,7 @@ export const stackGroups = [
 ];
 
 export const shortRoutes = [
+  { label: "/playstore", href: urls.shortPlayStore, external: false },
   { label: "/ScarletSurvivors", href: urls.shortScarletSurvivors, external: false },
   { label: "/Gensokyo", href: urls.gensokyoAtlas, external: false },
   { label: "/Higurashi", href: urls.higurashiArchive, external: false },
@@ -105,7 +121,7 @@ export const content = {
     meta: {
       title: "Remilya | Scarlet Survivors, Open-Source Tools & Game Localizations",
       description:
-        "Independent software & game developer behind Touhou 6 danmaku fangame Scarlet Survivors (featured on Japanese Touhou media 東方我楽多叢誌 — Godot 4, Windows, Linux, Android & Web), interactive Gensokyo 1:1 Atlas, VOICEVOX/Python desktop tools, and Turkish game patches.",
+        "Independent developer behind Scarlet Survivors (live on Google Play, 9× #1 on itch.io, featured on 東方我楽多叢誌), Gensokyo 1:1 Atlas, VOICEVOX/Python desktop tools, and Turkish game patches.",
       ogLocale: "en_US"
     },
     aria: {
@@ -137,70 +153,75 @@ export const content = {
     },
     hero: {
       pressBanner: {
-        badge: "★ FIRST TR",
-        text: "Featured on Touhou Garakuta!",
-        meta: "Scarlet Survivors · 東方我楽多叢誌 · Dec 6, 2026",
+        badge: "★ 9× #1 · LIVE",
+        text: "Now on Google Play & Featured in Japan!",
+        meta: "Google Play · 9× #1 itch.io · 東方我楽多叢誌",
         cta: "↓"
       },
       kicker: "REMILYA // SOFTWARE · GAMES · LOCALIZATION",
       lead:
         "Building indie games in Godot 4, local voice & desktop tools, and full Turkish game & manga localizations.",
       sub:
-        "Creator of Touhou 6 survivors fangame Scarlet Survivors (Windows, Linux, Android & Web), Gensokyo 1:1 3D Atlas, Ren'Py VN Scarlet Savior, and open-source utilities.",
+        "Creator of Touhou 6 survivors fangame Scarlet Survivors (Google Play, PC, Steam Deck & Web), Gensokyo 1:1 3D Atlas, Ren'Py VN Scarlet Savior, and open-source utilities.",
       ctaPrimary: "Browse Projects",
       ctaSecondary: "GitHub Profile",
       scrollHint: "Scroll down or press ↓",
       quickLinks: [
+        { label: "Google Play", href: urls.shortPlayStore, external: false },
         { label: "Scarlet Survivors", href: urls.scarletSurvivorsItch, external: true },
         { label: "Gensokyo 1:1 Atlas", href: urls.gensokyoAtlas, external: false },
         { label: "Higurashi TR", href: urls.higurashiArchive, external: false },
         { label: "Umineko TR", href: urls.uminekoArchive, external: false }
       ],
       medallionBadges: [
-        { code: "Scarlet Survivors", label: "Godot 4 · Win / Linux / APK / Web" },
+        { code: "Scarlet Survivors", label: "Google Play · Win / Linux / Web" },
         { code: "Gensokyo 1:1", label: "2D & 3D Atlas" },
         { code: "Umineko & Higurashi", label: "Turkish Patches" }
       ]
     },
     press: {
-      eyebrow: "PRESS FEATURE · DEC 6, 2026",
+      eyebrow: "PRESS & RANKINGS · DEC 2026",
       cap: "F",
       restTitle: "eatured in Japan!",
       subhead:
-        "First Turkish developer featured on Japan's premier Touhou media portal, Touhou Garakuta.",
+        "First Turkish developer featured on Touhou Garakuta. Now live on Google Play and 9× #1 on itch.io.",
       outletJp: "東方我楽多叢誌",
       outlet: "TOUHOU GARAKUTA",
       date: "2026.12.06",
       stamp: "号外",
       firstBadge: "★ FIRST TURKISH DEV",
       kind: "PRESS RELEASE",
-      gameSub: "Touhou 6 (EoSD) · Free Danmaku Survivors",
+      gameSub: "Touhou 6 (EoSD) · Free Offline Danmaku Survivors",
       jpHeadline:
         "「東方紅魔郷リスペクトの完全無料・3Dピクセル弾幕サバイバーズ『Scarlet Survivors』v2.0.5公開！日本語完全対応・描き下ろし水彩エンディング＆全15曲アレンジOST収録」",
       summary:
-        "My Touhou 6 fangame Scarlet Survivors got featured on Japan's biggest Touhou media portal.",
+        "My Touhou 6 fangame Scarlet Survivors got featured on Japan's biggest Touhou media portal, hit 9× #1 on itch.io, and launched free on Google Play.",
       source: "touhougarakuta.com/news/261206a/",
       cardLink: "Open Article ↗",
       ctaArticle: "Read on Touhou Garakuta ↗",
-      ctaPlay: "Play Free (itch.io) →",
-      ctaOst: "15-Track OST →",
+      ctaPlayStore: "Google Play →",
+      ctaPlay: "itch.io (PC / Web) →",
+      footLinks: [
+        { label: "15-Track OST →", href: urls.scarletSurvivorsOst, external: true },
+        { label: "Press Kit (EN) →", href: urls.pressKitEn, external: true }
+      ],
       stats: [
         {
           highlight: true,
+          value: "#1 Survivor-like",
+          label: "9× #1 itch.io · #3 Bullet Hell"
+        },
+        {
+          value: "Google Play",
+          label: "177+ Countries · Free & Offline"
+        },
+        {
           value: "FIRST TR",
           label: "Touhou Garakuta Feature"
         },
         {
           value: "12 Heroes",
-          label: "7 Stages · A/B Types"
-        },
-        {
-          value: "31 Spells",
-          label: "21 Evolutions · 4 Unions"
-        },
-        {
-          value: "15-Track OST",
-          label: "Win · Linux · APK · Web"
+          label: "7 Stages · 5 Lang · 15 OST"
         }
       ]
     },
@@ -210,8 +231,8 @@ export const content = {
       compInspect: "Open Slice",
       compLaunch: "Open ↗",
       compLaunchPrefix: "Open",
-      scarletPlayAria: "Scarlet Survivors - Play official 16:9 YouTube trailer",
-      scarletVideoTitle: "Official 16:9 Trailer",
+      scarletPlayAria: "Scarlet Survivors v2.1 - Play official 16:9 YouTube trailer",
+      scarletVideoTitle: "v2.1 Official 16:9 Trailer",
       ytPlayAria: "Higurashi When They Cry TR - Play YouTube video",
       higuLangLabel: "Script Language",
       umiPlayAria: "Umineko When They Cry TR - Play Special Tea Party trailer",
@@ -219,25 +240,31 @@ export const content = {
       items: [
         {
           k: 1,
-          eyebrow: "01 // GODOT 4 DANMAKU SURVIVORS (WIN · LINUX · ANDROID · WEB)",
+          eyebrow: "01 // GODOT 4 DANMAKU SURVIVORS (GOOGLE PLAY · PC · DECK · WEB)",
           cap: "S",
           restTitle: "carlet Survivors",
           fullTitle: "Scarlet Survivors",
           shortLabel: "Scarlet Survivors",
-          compSub: "Win · Linux · APK · Web",
+          compSub: "Google Play · PC · Web",
           desc:
-            "Free Touhou 6 danmaku survivors fangame made in Godot 4.",
+            "Free, offline Touhou 6 danmaku survivors fangame. Now live on Google Play and 9× #1 on itch.io.",
           pressLabel: "★ FIRST TR · Touhou Garakuta Feature ↗",
           pressHref: urls.touhouGarakutaNews,
           pills: [
-            "Win · Linux · Android · Web (EN / TR / JP)"
+            "Google Play · Win · Linux · Web",
+            "#1 Survivor-like · #3 Bullet Hell",
+            "5 Languages (EN / TR / JP / ES / 中文)"
           ],
-          primaryLabel: "Play Free on itch.io →",
+          playStoreLabel: "Google Play →",
+          playStoreHref: urls.scarletSurvivorsPlayStore,
+          primaryLabel: "itch.io Free →",
           primaryHref: urls.scarletSurvivorsItch,
           primaryExternal: true,
-          secondaryLabel: "Watch 16:9 Trailer →",
-          secondaryHref: urls.scarletSurvivorsTrailer,
-          secondaryExternal: true
+          extraLinks: [
+            { label: "BOOTH (JP) →", href: urls.scarletSurvivorsBooth, external: true },
+            { label: "Neko Pack + OST ($5) →", href: urls.scarletSurvivorsNekoPack, external: true },
+            { label: "16:9 Trailer →", href: urls.scarletSurvivorsTrailer, external: true }
+          ]
         },
         {
           k: 2,
@@ -477,7 +504,7 @@ export const content = {
           kind: "OSS · Games · Modding",
           title: "Independent Software & Game Localization",
           summary:
-            "Built Touhou 6 action game Scarlet Survivors (Godot 4, Windows & Android), Gensokyo 1:1 Atlas, Ren'Py VN Scarlet Savior, Turkish patches for Umineko, Higurashi, and RAIDOU Remastered, plus open-source desktop tools."
+            "Built Touhou 6 fangame Scarlet Survivors (live on Google Play, 9× #1 on itch.io, featured on Touhou Garakuta), Gensokyo 1:1 Atlas, Ren'Py VN Scarlet Savior, Turkish patches for Umineko, Higurashi, and RAIDOU Remastered, plus open-source desktop tools."
         }
       ]
     },
@@ -514,7 +541,7 @@ export const content = {
         {
           label: "itch.io",
           handle: "@remilya356",
-          desc: "Scarlet Survivors (Win/APK), Scarlet Savior VN & 3D assets",
+          desc: "Scarlet Survivors (PC/Web/APK), Neko Pack & Scarlet Savior VN",
           href: urls.itchProfile,
           icon: "i-game"
         }
@@ -525,7 +552,7 @@ export const content = {
     meta: {
       title: "Remilya | Scarlet Survivors, Açık Kaynak Araçlar ve Oyun Yerelleştirme",
       description:
-        "Japon Touhou medyası 東方我楽多叢誌'de habere çıkan ilk Türk geliştirici — Godot 4 ile geliştirilen Scarlet Survivors (Windows, Linux, Android & Web), 2D/3D Gensokyo 1:1 Atlası, yerel VOICEVOX/Python araçları ve Umineko/Higurashi Türkçe oyun yamaları.",
+        "Google Play'de yayında, itch.io'da 9× #1 ve Japon Touhou medyası 東方我楽多叢誌'de yer alan ilk Türk geliştirici: Scarlet Survivors, 2D/3D Gensokyo 1:1 Atlası, yerel VOICEVOX/Python araçları ve Türkçe oyun yamaları.",
       ogLocale: "tr_TR"
     },
     aria: {
@@ -557,70 +584,75 @@ export const content = {
     },
     hero: {
       pressBanner: {
-        badge: "★ İLK TÜRK",
-        text: "Japon Touhou Medyasında Habere Çıktım!",
-        meta: "Scarlet Survivors · 東方我楽多叢誌 · 06.12.2026",
+        badge: "★ 9× #1 · YAYINDA",
+        text: "Google Play'de & Japonya'da Haberde!",
+        meta: "Google Play · itch.io 9× #1 · 東方我楽多叢誌",
         cta: "↓"
       },
       kicker: "REMILYA // YAZILIM · OYUN · ÇEVİRİ",
       lead:
         "Godot 4 ile oyunlar, yerel ses ve masaüstü araçları geliştiriyor; oyun ve mangaları Türkçeye çeviriyorum.",
       sub:
-        "Windows, Linux, Android ve Web için Scarlet Survivors (Touhou 6 fangame), 2D/3D Gensokyo 1:1 Atlası, Scarlet Savior görsel romanı ve açık kaynak araçlar.",
+        "Google Play, PC, Steam Deck ve Web için Scarlet Survivors (Touhou 6 hayran oyunu), 2D/3D Gensokyo 1:1 Atlası, Scarlet Savior görsel romanı ve açık kaynak araçlar.",
       ctaPrimary: "Projelere Bak",
       ctaSecondary: "GitHub Profili",
       scrollHint: "Aşağı kaydır veya ↓ tuşuna bas",
       quickLinks: [
+        { label: "Google Play", href: urls.shortPlayStore, external: false },
         { label: "Scarlet Survivors", href: urls.scarletSurvivorsItch, external: true },
         { label: "Gensokyo 1:1 Atlas", href: urls.gensokyoAtlas, external: false },
         { label: "Higurashi TR", href: urls.higurashiArchive, external: false },
         { label: "Umineko TR", href: urls.uminekoArchive, external: false }
       ],
       medallionBadges: [
-        { code: "Scarlet Survivors", label: "GODOT 4 · WIN / LINUX / APK / WEB" },
+        { code: "Scarlet Survivors", label: "GOOGLE PLAY · WIN / LINUX / WEB" },
         { code: "Gensokyo 1:1", label: "2D & 3D ATLAS" },
         { code: "Umineko & Higurashi", label: "TÜRKÇE YAMA" }
       ]
     },
     press: {
-      eyebrow: "BASINDA · 06 ARALIK 2026",
+      eyebrow: "BASINDA VE SIRALAMALAR · ARALIK 2026",
       cap: "H",
       restTitle: "abere Çıktım!",
       subhead:
-        "Japonya'nın en köklü Touhou medya platformu Touhou Garakuta'da yer alan ilk Türk geliştirici.",
+        "Touhou Garakuta'da yer alan ilk Türk geliştirici. Şimdi Google Play'de yayında ve itch.io'da 9× #1.",
       outletJp: "東方我楽多叢誌",
       outlet: "TOUHOU GARAKUTA",
       date: "06.12.2026",
       stamp: "号外",
       firstBadge: "★ İLK TÜRK GELİŞTİRİCİ",
       kind: "BASIN BÜLTENİ",
-      gameSub: "Touhou 6 (EoSD) · Ücretsiz Danmaku Survivors",
+      gameSub: "Touhou 6 (EoSD) · Ücretsiz & Çevrimdışı Danmaku",
       jpHeadline:
         "「東方紅魔郷リスペクトの完全無料・3Dピクセル弾幕サバイバーズ『Scarlet Survivors』v2.0.5公開！日本語完全対応・描き下ろし水彩エンディング＆全15曲アレンジOST収録」",
       summary:
-        "Touhou 6 hayran oyunum Scarlet Survivors, Japonya'nın en büyük Touhou yayın platformunda haber oldu.",
+        "Touhou 6 hayran oyunum Scarlet Survivors, Japonya'nın en büyük Touhou yayın platformunda haber oldu; itch.io'da 9× #1'e ulaşıp Google Play'de yayına girdi.",
       source: "touhougarakuta.com/news/261206a/",
       cardLink: "Japonca Haberi Aç ↗",
       ctaArticle: "Haberi Oku · Touhou Garakuta ↗",
-      ctaPlay: "Ücretsiz Oyna →",
-      ctaOst: "15 Parça OST →",
+      ctaPlayStore: "Google Play →",
+      ctaPlay: "itch.io (PC / Web) →",
+      footLinks: [
+        { label: "15 Parça OST →", href: urls.scarletSurvivorsOst, external: true },
+        { label: "Press Kit (TR) →", href: urls.pressKitTr, external: true }
+      ],
       stats: [
         {
           highlight: true,
+          value: "9× #1 · itch.io",
+          label: "#1 Survivor-like · #3 Bullet Hell"
+        },
+        {
+          value: "Google Play",
+          label: "177+ Ülke · Ücretsiz & Çevrimdışı"
+        },
+        {
           value: "İLK TÜRK",
-          label: "Touhou Garakuta'da!"
+          label: "Touhou Garakuta Haberi"
         },
         {
           value: "12 Karakter",
-          label: "7 Bölüm · A/B Tipleri"
-        },
-        {
-          value: "31 Spell Card",
-          label: "21 Evrim · 4 Union"
-        },
-        {
-          value: "15 Parça OST",
-          label: "Win · Linux · APK · Web"
+          label: "7 Bölüm · 5 Dil · 15 OST"
         }
       ]
     },
@@ -630,8 +662,8 @@ export const content = {
       compInspect: "Dilimi Aç",
       compLaunch: "Aç ↗",
       compLaunchPrefix: "Aç:",
-      scarletPlayAria: "Scarlet Survivors - Resmi 16:9 YouTube fragmanını oynat",
-      scarletVideoTitle: "Resmi 16:9 Fragman",
+      scarletPlayAria: "Scarlet Survivors v2.1 - Resmi 16:9 YouTube fragmanını oynat",
+      scarletVideoTitle: "v2.1 Resmi 16:9 Fragman",
       ytPlayAria: "Higurashi When They Cry TR - YouTube videosunu oynat",
       higuLangLabel: "Metin Dili",
       umiPlayAria: "Umineko When They Cry TR - Özel Çay Partisi fragmanını oynat",
@@ -639,25 +671,31 @@ export const content = {
       items: [
         {
           k: 1,
-          eyebrow: "01 // GODOT 4 DANMAKU SURVIVORS (WIN · LINUX · ANDROID · WEB)",
+          eyebrow: "01 // GODOT 4 DANMAKU SURVIVORS (GOOGLE PLAY · PC · DECK · WEB)",
           cap: "S",
           restTitle: "carlet Survivors",
           fullTitle: "Scarlet Survivors",
           shortLabel: "Scarlet Survivors",
-          compSub: "Win · Linux · APK · Web",
+          compSub: "Google Play · PC · Web",
           desc:
-            "Touhou 6 temalı, tamamen ücretsiz danmaku hayatta kalma oyunu.",
+            "Touhou 6 temalı, tamamen ücretsiz ve çevrimdışı danmaku hayatta kalma oyunu. Google Play'de yayında, itch.io'da 9× #1.",
           pressLabel: "★ İLK TÜRK · Touhou Garakuta Haberi ↗",
           pressHref: urls.touhouGarakutaNews,
           pills: [
-            "Win · Linux · Android · Web (TR / EN / JP)"
+            "Google Play · Win · Linux · Web",
+            "#1 Survivor-like · #3 Bullet Hell",
+            "5 Dil (TR / EN / JP / ES / 中文)"
           ],
-          primaryLabel: "itch.io'dan Ücretsiz Oyna →",
+          playStoreLabel: "Google Play →",
+          playStoreHref: urls.scarletSurvivorsPlayStore,
+          primaryLabel: "itch.io Ücretsiz →",
           primaryHref: urls.scarletSurvivorsItch,
           primaryExternal: true,
-          secondaryLabel: "Fragmanı İzle (YouTube) →",
-          secondaryHref: urls.scarletSurvivorsTrailer,
-          secondaryExternal: true
+          extraLinks: [
+            { label: "BOOTH (JP) →", href: urls.scarletSurvivorsBooth, external: true },
+            { label: "Neko Pack + OST ($5) →", href: urls.scarletSurvivorsNekoPack, external: true },
+            { label: "16:9 Fragman →", href: urls.scarletSurvivorsTrailer, external: true }
+          ]
         },
         {
           k: 2,
@@ -897,7 +935,7 @@ export const content = {
           kind: "Açık Kaynak · Oyun · Yama",
           title: "Bağımsız Yazılım ve Oyun Yerelleştirme",
           summary:
-            "Godot 4 ile Scarlet Survivors (Windows & Android), 2D/3D Gensokyo 1:1 atlası, Scarlet Savior görsel romanı, Umineko/Higurashi/RAIDOU Türkçe oyun yamaları ve açık kaynak masaüstü araçları geliştirdim."
+            "Google Play'de yayımlanan, itch.io'da 9× #1'e ulaşan ve Touhou Garakuta'da haber olan Scarlet Survivors, 2D/3D Gensokyo 1:1 atlası, Scarlet Savior, Umineko/Higurashi/RAIDOU Türkçe yamaları ve açık kaynak araçlar geliştirdim."
         }
       ]
     },
@@ -934,7 +972,7 @@ export const content = {
         {
           label: "itch.io",
           handle: "@remilya356",
-          desc: "Scarlet Survivors (Win/APK), Scarlet Savior VN ve 3D modeller",
+          desc: "Scarlet Survivors (PC/Web/APK), Neko Pack ve Scarlet Savior VN",
           href: urls.itchProfile,
           icon: "i-game"
         }
@@ -945,7 +983,7 @@ export const content = {
     meta: {
       title: "Remilya | Scarlet Survivors・オープンソース開発・ゲームローカライズ",
       description:
-        "トルコ人開発者として初めて東方我楽多叢誌に掲載！Godot 4製・東方紅魔郷二次創作弾幕サバイバー『Scarlet Survivors』（Windows・Linux・Android・Web）、幻想郷1:1 2D/3Dアトラス、VOICEVOXツールを手掛ける個人開発者Remilyaのポートフォリオ。",
+        "Google Play配信中・itch.io 9冠・トルコ人初となる東方我楽多叢誌掲載作『Scarlet Survivors』や幻想郷1:1アトラス、VOICEVOXツールを手掛ける個人開発者Remilyaのポートフォリオ。",
       ogLocale: "ja_JP"
     },
     aria: {
@@ -977,70 +1015,76 @@ export const content = {
     },
     hero: {
       pressBanner: {
-        badge: "★ トルコ人初",
-        text: "東方我楽多叢誌に掲載されました！",
-        meta: "Scarlet Survivors · 2026.12.06",
+        badge: "★ itch.io 9冠",
+        text: "Google Play配信中 & 東方我楽多叢誌に掲載！",
+        meta: "Google Play · itch.io 9冠 · 東方我楽多叢誌",
         cta: "↓"
       },
       kicker: "REMILYA // ソフトウェア · ゲーム · ローカライズ",
       lead:
         "Godot 4によるインディーゲーム、ローカル音声・デスクトップツール、ゲームローカライズを制作しています。",
       sub:
-        "東方紅魔郷二次創作『Scarlet Survivors』（Windows / Linux / Android / Web）、幻想郷 1:1 3Dアトラス、Ren'Py作品『Scarlet Savior』、オープンソースツールを開発。",
+        "東方紅魔郷二次創作『Scarlet Survivors』（Google Play / PC / Steam Deck / Web）、幻想郷 1:1 3Dアトラス、Ren'Py作品『Scarlet Savior』、オープンソースツールを開発。",
       ctaPrimary: "作品を見る",
       ctaSecondary: "GitHub",
       scrollHint: "スクロール または ↓ キーで進む",
       quickLinks: [
+        { label: "Google Play", href: urls.shortPlayStore, external: false },
         { label: "Scarlet Survivors", href: urls.scarletSurvivorsItch, external: true },
         { label: "幻想郷 1:1 アトラス", href: urls.gensokyoAtlas, external: false },
         { label: "ひぐらし TR", href: urls.higurashiArchive, external: false },
         { label: "うみねこ TR", href: urls.uminekoArchive, external: false }
       ],
       medallionBadges: [
-        { code: "Scarlet Survivors", label: "GODOT 4 · WIN / LINUX / APK / WEB" },
+        { code: "Scarlet Survivors", label: "GOOGLE PLAY · WIN / LINUX / WEB" },
         { code: "Gensokyo 1:1", label: "2D & 3D アトラス" },
         { code: "ひぐらし・うみねこ", label: "トルコ語ローカライズ" }
       ]
     },
     press: {
-      eyebrow: "PRESS FEATURE · 2026.12.06",
+      eyebrow: "PRESS & RANKINGS · 2026.12",
       cap: "東",
       restTitle: "方我楽多叢誌に掲載！",
       subhead:
-        "トルコ人個人開発者として初めて、東方Project専門メディア『東方我楽多叢誌』に掲載されました。",
+        "トルコ人開発者として初掲載。Google Play配信中、さらにitch.ioで9冠を達成しました。",
       outletJp: "東方我楽多叢誌",
       outlet: "TOUHOU GARAKUTA",
       date: "2026.12.06",
       stamp: "号外",
       firstBadge: "★ トルコ人開発者初",
       kind: "プレスリリース",
-      gameSub: "東方紅魔郷リスペクト · 完全無料弾幕サバイバーズ",
+      gameSub: "東方紅魔郷リスペクト · 完全無料・オフライン弾幕",
       jpHeadline:
         "「東方紅魔郷リスペクトの完全無料・3Dピクセル弾幕サバイバーズ『Scarlet Survivors』v2.0.5公開！日本語完全対応・描き下ろし水彩エンディング＆全15曲アレンジOST収録」",
       summary:
-        "東方紅魔郷の二次創作ゲーム『Scarlet Survivors』が、東方専門メディア『東方我楽多叢誌』に掲載されました。",
+        "東方紅魔郷の二次創作ゲーム『Scarlet Survivors』が東方我楽多叢誌に掲載され、itch.io 9冠達成およびGoogle Play無料配信を開始しました。",
       source: "touhougarakuta.com/news/261206a/",
       cardLink: "掲載記事を開く ↗",
       ctaArticle: "東方我楽多叢誌の記事を読む ↗",
-      ctaPlay: "無料で遊ぶ (itch.io) →",
-      ctaOst: "全15曲 OST →",
+      ctaPlayStore: "Google Play →",
+      ctaPlay: "itch.io (PC / Web) →",
+      footLinks: [
+        { label: "BOOTH (日本) →", href: urls.scarletSurvivorsBooth, external: true },
+        { label: "全15曲 OST →", href: urls.scarletSurvivorsOst, external: true },
+        { label: "Press Kit (JP) →", href: urls.pressKitJa, external: true }
+      ],
       stats: [
         {
           highlight: true,
+          value: "itch.io 9冠",
+          label: "サバイバー1位 · 弾幕3位"
+        },
+        {
+          value: "Google Play",
+          label: "世界177+地域 · 完全無料"
+        },
+        {
           value: "トルコ人初",
           label: "東方我楽多叢誌 掲載"
         },
         {
-          value: "全12キャラ",
-          label: "全7面 · A/Bタイプ"
-        },
-        {
-          value: "31スペル",
-          label: "21進化 · 4ユニオン"
-        },
-        {
-          value: "全15曲 OST",
-          label: "Win・Linux・APK・Web"
+          value: "12キャラ・5言語",
+          label: "全7面 · 31スペル · 15曲OST"
         }
       ]
     },
@@ -1050,8 +1094,8 @@ export const content = {
       compInspect: "開く",
       compLaunch: "開く ↗",
       compLaunchPrefix: "開く:",
-      scarletPlayAria: "Scarlet Survivors - 公式16:9トレーラーを再生",
-      scarletVideoTitle: "公式 16:9 トレーラー",
+      scarletPlayAria: "Scarlet Survivors v2.1 - 公式16:9トレーラーを再生",
+      scarletVideoTitle: "v2.1 公式 16:9 トレーラー",
       ytPlayAria: "ひぐらしのなく頃に トルコ語パッチ - YouTube動画を再生",
       higuLangLabel: "テキスト言語",
       umiPlayAria: "うみねこのなく頃に トルコ語パッチ - 特別お茶会トレーラーを再生",
@@ -1059,25 +1103,31 @@ export const content = {
       items: [
         {
           k: 1,
-          eyebrow: "01 // GODOT 4 弾幕サバイバー（WIN · LINUX · ANDROID · WEB）",
+          eyebrow: "01 // GODOT 4 弾幕サバイバー（GOOGLE PLAY · PC · DECK · WEB）",
           cap: "S",
           restTitle: "carlet Survivors",
           fullTitle: "Scarlet Survivors",
           shortLabel: "Scarlet Survivors",
-          compSub: "Win · Linux · APK · Web",
+          compSub: "Google Play · PC · Web",
           desc:
-            "Godot 4で制作した、完全無料の東方紅魔郷・弾幕サバイバーゲーム。",
+            "完全無料・オフラインの東方紅魔郷弾幕サバイバーゲーム。Google Play配信中、itch.io 9冠達成。",
           pressLabel: "★ トルコ人初 · 東方我楽多叢誌 掲載記事 ↗",
           pressHref: urls.touhouGarakutaNews,
           pills: [
-            "Win · Linux · Android · Web (JP / EN / TR)"
+            "Google Play · Win · Linux · Web",
+            "itch.io 9冠 · 弾幕3位",
+            "5言語対応 (JP / EN / TR / ES / 中文)"
           ],
-          primaryLabel: "itch.ioで無料プレイ →",
+          playStoreLabel: "Google Play →",
+          playStoreHref: urls.scarletSurvivorsPlayStore,
+          primaryLabel: "itch.io 無料プレイ →",
           primaryHref: urls.scarletSurvivorsItch,
           primaryExternal: true,
-          secondaryLabel: "16:9トレーラーを見る →",
-          secondaryHref: urls.scarletSurvivorsTrailer,
-          secondaryExternal: true
+          extraLinks: [
+            { label: "BOOTH →", href: urls.scarletSurvivorsBooth, external: true },
+            { label: "Neko Pack + OST ($5) →", href: urls.scarletSurvivorsNekoPack, external: true },
+            { label: "16:9トレーラー →", href: urls.scarletSurvivorsTrailer, external: true }
+          ]
         },
         {
           k: 2,
@@ -1282,7 +1332,7 @@ export const content = {
           kind: "OSS · ゲーム · ローカライズ",
           title: "個人ゲーム開発・ソフトウェア・ローカライズ",
           summary:
-            "Godot 4による東方二次創作『Scarlet Survivors』（Windows / Android）、幻想郷1:1アトラス、Ren'Py作品『Scarlet Savior』、ひぐらし・うみねこ・RAIDOUのトルコ語パッチおよびOSSツールを開発。"
+            "Google Play配信中・itch.io 9冠・東方我楽多叢誌掲載の『Scarlet Survivors』、幻想郷1:1アトラス、『Scarlet Savior』、ひぐらし・うみねこ・RAIDOUのトルコ語パッチおよびOSSツールを開発。"
         }
       ]
     },
@@ -1319,7 +1369,7 @@ export const content = {
         {
           label: "itch.io",
           handle: "@remilya356",
-          desc: "Scarlet Survivors (Win/APK)・Scarlet Savior VN・3D素材",
+          desc: "Scarlet Survivors (PC/Web/APK)・Neko Pack・Scarlet Savior VN",
           href: urls.itchProfile,
           icon: "i-game"
         }

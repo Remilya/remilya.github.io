@@ -37,9 +37,9 @@ The visual system pairs **Remilya's OC mascot identity (`R / REMILYA` hand-drawn
 
 ## Stage Architecture (`100svh` Scroll Deck)
 1. **`#top` - Hero**: Asymmetric two-column poster + Breaking-Press Scarlet ribbon + Remilya OC Mascot (`assets/remilya-mascot.webp`) over a rotated ultraviolet Persona frame with project chips underneath (led by **Scarlet Survivors**).
-2. **`#press` - Press Spotlight (`Touhou Garakuta / 東方我楽多叢誌 Extra Edition`)**: Full-screen `100svh` Japanese-zine front page celebrating **Scarlet Survivors** as the first Turkish developer feature on Touhou Garakuta (`2026-12-06`), with authentic Japanese headline, highlight metrics, direct article CTA (`fxDanmaku`), and 15-track OST link.
+2. **`#press` - Press & Rankings (`Touhou Garakuta / 東方我楽多叢誌 Extra Edition`)**: Full-screen `100svh` Japanese-zine front page celebrating **Scarlet Survivors** as the first Turkish developer feature on Touhou Garakuta (`2026-12-06`), `9× #1` organic itch.io rankings, and live Google Play release, with direct Touhou Garakuta, Google Play (`.btn-play`), itch.io, OST, and Press Kit links.
 3. **`#library` - Featured Projects (`7-Stop Sticky 15° Polygon Stage`)**:
-   - **Stop 1 (`#3b0764`)**: Scarlet Survivors (`Godot 4` Touhou 6 danmaku survivors for Windows, Linux, Android & Web) + Touhou Garakuta press badge + lossless pixel-art 16:9 trailer facade (`youtube-nocookie.com`)
+   - **Stop 1 (`#3b0764`)**: Scarlet Survivors (`Godot 4` Touhou 6 danmaku survivors live on Google Play, Windows, Linux/Steam Deck & Web) + Touhou Garakuta press badge + `v2.1` EN/JP 16:9 trailer facade (`youtube-nocookie.com`) + BOOTH & Scarlet Neko Pack links
    - **Stop 2 (`#5b21b6`)**: Gensokyo 1:1 Interactive Atlas (`remilya.dev/Gensokyo/`)
    - **Stop 3 (`#2e1065`)**: Higurashi When They Cry TR (`remilya.dev/Higurashi/`) + embedded YouTube showcase video & live `TR / EN / 日本語` dialogue switcher
    - **Stop 4 (`#6b21a8`)**: Umineko When They Cry TR (`remilya.dev/Umineko/`) + Special Tea Party trailer preview & live `TR / EN / 日本語` Beatrice Red Truth switcher

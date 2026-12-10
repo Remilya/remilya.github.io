@@ -1,6 +1,6 @@
-import { gesture } from "./deck.js?v=20261206";
-import { content } from "./content.js?v=20261206";
-import { fxMangaTurn } from "./sakuga-fx.js?v=20261206";
+import { gesture } from "./deck.js?v=20261210";
+import { content } from "./content.js?v=20261210";
+import { fxMangaTurn } from "./sakuga-fx.js?v=20261210";
 
 const deterministicRand = (seed) => {
   const x = Math.sin(seed * 9301 + 49297) * 233280;
